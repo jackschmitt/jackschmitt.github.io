@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>.t{fill:#1f3b2d}@media (prefers-color-scheme:dark){.t{fill:#fff}}</style>
   <text x="16" y="22" text-anchor="middle"
-        font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
         font-size="17" font-weight="700" textLength="27" lengthAdjust="spacingAndGlyphs">
-    <tspan fill="#e0973b">[</tspan><tspan fill="#f5f3ee">JS</tspan><tspan fill="#e0973b">]</tspan>
+    <tspan fill="#a9764f">[</tspan><tspan class="t">JS</tspan><tspan fill="#a9764f">]</tspan>
   </text>
 </svg>

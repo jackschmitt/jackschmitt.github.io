@@ -2,657 +2,348 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jack Schmitt</title>
-<meta name="description" content="Jack Schmitt, Computer Engineering student at the University of South Carolina. I build hardware and the software that runs on it.">
+<meta name="description" content="Jack Schmitt, computer engineering senior at the University of South Carolina. Projects in hardware and software, experience and contact details.">
+<meta property="og:title" content="Jack Schmitt">
+<meta property="og:description" content="Computer engineering senior at the University of South Carolina. Projects, experience and contact details.">
+<meta property="og:image" content="https://jackschmitt.github.io/assets/headshot.png">
+<meta property="og:url" content="https://jackschmitt.github.io/">
 
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#projects">Skip to projects</a>
 
-<!-- ============ NAV ============ -->
-<header class="site-header" id="site-header">
-  <div class="nav-wrap">
-    <a href="#home" class="logo" aria-label="Jack Schmitt, home">
-      <span class="logo-bracket">[</span>JS<span class="logo-bracket">]</span>
-    </a>
-
-    <nav class="primary-nav" id="primary-nav">
-      <a href="#home" class="nav-link" data-section="home">Home</a>
-      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
-      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
-      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
-      <a href="#resume" class="nav-link" data-section="resume">Resume</a>
-      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Page">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="intro">
+      <div class="about">
+        <h1>Jack <br>Schmitt</h1>
+        <p>Computer engineering senior at the University of South Carolina, with an AI concentration and an electrical engineering minor. I graduate in May 2027 and start the Cox LEAD rotational program in Atlanta that June.</p>
+        <!-- Add a Résumé link here once the updated PDF is in assets/resume/ (see NOTES.md) -->
+        <nav aria-label="Links">
+          <a href="mailto:jackschmitt7@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/john-schmitty" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/jackschmitt" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <figure class="frame portrait">
+            <div class="wood"><div class="mat"><img src="assets/frames/jack.webp" width="1000" height="1500" fetchpriority="high" alt="Jack Schmitt outdoors in a blue polo"></div></div>
+          </figure>
+    </div>
   </div>
 </header>
 
 <main>
-
-  <!-- ============ HOME / HERO ============ -->
-  <section id="home" class="section hero">
-    <div class="grid-bg" aria-hidden="true"></div>
-    <svg class="circuit-bg" aria-hidden="true" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
-      <g fill="none" stroke="currentColor" stroke-width="1.5">
-        <path d="M0 120 H260 V220 H520 V90 H900 V300"/>
-        <path d="M1200 500 H940 V400 H700 V620 H320 V500 H0"/>
-        <path d="M600 0 V160 H820 V340"/>
-        <path d="M180 800 V640 H420 V740 H680"/>
-      </g>
-      <g fill="currentColor">
-        <circle cx="260" cy="120" r="4"/>
-        <circle cx="520" cy="220" r="4"/>
-        <circle cx="900" cy="90" r="4"/>
-        <circle cx="940" cy="500" r="4"/>
-        <circle cx="700" cy="400" r="4"/>
-        <circle cx="320" cy="620" r="4"/>
-        <circle cx="820" cy="160" r="4"/>
-        <circle cx="420" cy="640" r="4"/>
-      </g>
-    </svg>
-
-    <div class="section-inner hero-grid">
-      <div class="hero-copy fade-in">
-        <p class="eyebrow">// 00: HOME</p>
-        <h1 class="hero-name">Jack Schmitt</h1>
-        <p class="hero-tagline">Computer Engineer @ UofSC</p>
-        <p class="hero-intro">
-          Senior at South Carolina: B.S.E. Computer Engineering, AI concentration, EE minor.
-          I'm a leader and have a passion for building hardware as well as the software that runs on top.
-        </p>
-
-        <div class="hero-links">
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/john-schmitty" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn-ghost" href="https://github.com/jackschmitt" target="_blank" rel="noopener">GitHub</a>
-          <!-- Resume PDF should be placed at assets/resume/Jack_Schmitt_Resume.pdf -->
-          <a class="btn btn-ghost" href="assets/resume/Jack_Schmitt_Resume.pdf" download>Download Résumé</a>
-          <a class="btn btn-ghost" href="mailto:jackschmitt7@gmail.com">Email</a>
-        </div>
-      </div>
-
-      <div class="hero-aside fade-in">
-        <div class="photo-card">
-          <div class="photo-frame">
-            <img src="assets/headshot.png" alt="Jack Schmitt">
-            <span class="frame-corner corner-tl"></span>
-            <span class="frame-corner corner-tr"></span>
-            <span class="frame-corner corner-bl"></span>
-            <span class="frame-corner corner-br"></span>
+  <section id="projects" class="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <!-- Frames and buttons open the <template id="tpl-..."> that matches their data-project -->
+        <div class="row portal">
+          <figure class="frame " data-project="theta-tau">
+            <div class="wood"><div class="mat"><img src="assets/projects/theta-tau/homepage-2026.webp" width="1280" height="800" loading="lazy" alt="Home page of thetatauzd.org"></div></div>
+            <figcaption>The public home page, December 2026</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Theta Tau chapter portal</h3>
+            <p>The public site and member portal for my engineering fraternity. Members vote, log service hours, read minutes and check their standing in it. Since December 2026 it is the chapter’s official record.</p>
+            <p class="stack">JavaScript, Firebase, GitHub Pages</p>
+            <p class="links">
+              <button type="button" data-project="theta-tau" aria-haspopup="dialog" aria-label="See the full project: Theta Tau chapter portal">See the full project</button>
+              <a href="https://thetatauzd.org" target="_blank" rel="noopener">thetatauzd.org</a>
+            </p>
           </div>
-          <p class="photo-caption">FIG. 01: J. SCHMITT</p>
         </div>
-
-        <div class="hero-panel">
-          <div class="panel-header">
-            <span class="panel-dot"></span>
-            <span class="panel-title">SPEC: J.SCHMITT</span>
+        <div class="row relay">
+          <figure class="frame a object" data-project="telegraph">
+            <div class="wood"><div class="mat"><img src="assets/frames/relay-front.webp" width="495" height="510" loading="lazy" alt="Front of the telegraph relay board"></div></div>
+            <figcaption>Front of the relay board</figcaption>
+          </figure>
+          <figure class="frame b object" data-project="telegraph">
+            <div class="wood"><div class="mat"><img src="assets/frames/relay-back.webp" width="464" height="482" loading="lazy" alt="Back of the telegraph relay board"></div></div>
+            <figcaption>The wiring on the back</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Telegraph relay</h3>
+            <p>A Morse code link that passes through two relay stations in both directions. The first design fed back on itself. The third stores each signal, then forwards it, and adds 320 µs per hop. Four-person class project.</p>
+            <p class="stack">C++, STM32 Nucleo, NOR gates, MOSFETs</p>
+            <p class="links">
+              <button type="button" data-project="telegraph" aria-haspopup="dialog" aria-label="See the full project: Telegraph relay">See the full project</button>
+              <a href="https://github.com/jackschmitt/telegraph" target="_blank" rel="noopener">Code on GitHub</a>
+            </p>
           </div>
-          <dl class="panel-readout">
-            <div class="readout-row">
-              <dt>LOCATION</dt>
-              <dd>Atlanta, GA</dd>
-            </div>
-            <div class="readout-row">
-              <dt>PROGRAM</dt>
-              <dd>B.S.E. Computer Engineering, AI Concentration</dd>
-            </div>
-            <div class="readout-row">
-              <dt>MINOR</dt>
-              <dd>Electrical Engineering</dd>
-            </div>
-            <div class="readout-row">
-              <dt>INSTITUTION</dt>
-              <dd>University of South Carolina</dd>
-            </div>
-            <div class="readout-row">
-              <dt>GRAD DATE</dt>
-              <dd>May 2027</dd>
-            </div>
-            <div class="readout-row">
-              <dt>CREDENTIAL</dt>
-              <dd>Eagle Scout</dd>
-            </div>
-            <div class="readout-row">
-              <dt>STATUS</dt>
-              <dd><span class="status-dot"></span>Open to full-time roles (May 2027 start)</dd>
-            </div>
-          </dl>
         </div>
+        <div class="row lights">
+          <figure class="frame a" data-project="christmas-lights">
+            <div class="wood"><div class="mat"><img src="assets/frames/control-box.webp" width="1100" height="1467" loading="lazy" alt="Relays and wiring in the control box"></div></div>
+            <figcaption>Inside the control box</figcaption>
+          </figure>
+          <figure class="frame b" data-project="christmas-lights">
+            <div class="wood"><div class="mat"><img src="assets/frames/award.webp" width="800" height="1067" loading="lazy" alt="Jack next to the Best Use of Lights sign"></div></div>
+            <figcaption>Best Use of Lights</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Christmas light show</h3>
+            <p>A Raspberry Pi switches 24 relays in time with music, and an FM transmitter plays the song to cars outside. It won Best Use of Lights in the neighborhood contest.</p>
+            <p class="stack">Raspberry Pi, Python, 24 relays</p>
+            <p class="links">
+              <button type="button" data-project="christmas-lights" aria-haspopup="dialog" aria-label="See the project and video: Christmas light show">See the project and video</button>
+            </p>
+          </div>
+        </div>
+        <div class="row campus">
+          <figure class="frame " data-project="carolina-campus">
+            <div class="wood"><div class="mat"><img src="assets/projects/carolina-campus/state-house.webp" width="1600" height="900" loading="lazy" alt="The South Carolina State House at dusk in the game"></div></div>
+            <figcaption>The State House at dusk</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Carolina Campus</h3>
+            <p>A browser game where you walk, drive or fly around campus and downtown Columbia. The city is built from public map, elevation and aerial data. Private while I work on it.</p>
+            <p class="stack">three.js, Rapier, Vite, Node</p>
+            <p class="links">
+              <button type="button" data-project="carolina-campus" aria-haspopup="dialog" aria-label="See the full project: Carolina Campus">See the full project</button>
+            </p>
+          </div>
+        </div>
+        <div class="row mirror">
+          <figure class="frame" data-project="magic-mirror">
+            <div class="wood"><div class="mat"><img src="assets/frames/mirror.webp" width="1100" height="1467" loading="lazy" alt="The finished magic mirror"></div></div>
+          </figure>
+          <div class="text">
+            <h3>Magic mirror</h3>
+            <p>Two-way glass in a stained wood frame, over a monitor that shows the time and weather. It still runs at home.</p>
+            <p class="stack">Raspberry Pi 3B+, MagicMirror²</p>
+            <p class="links">
+              <button type="button" data-project="magic-mirror" aria-haspopup="dialog" aria-label="See the full project: Magic mirror">See the full project</button>
+              <a href="https://github.com/jackschmitt/MagicMirror" target="_blank" rel="noopener">Code on GitHub</a>
+            </p>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="more">
+    <div class="wrap">
+      <h2>More projects</h2>
+      <div class="list-two">
+        <article>
+          <h3>Self-driving Duckiebot</h3>
+          <p>PID control that keeps a small robot in its lane.</p>
+          <p class="stack">ROS, Docker, Python</p>
+          <p class="links"><button type="button" data-project="duckiebot" aria-haspopup="dialog" aria-label="See the project and video: Self-driving Duckiebot">See the project and video</button></p>
+        </article>
+        <article>
+          <h3>Home camera server</h3>
+          <p>Three Wi-Fi cameras record to an old Acer laptop that also runs the object detection. When its Wi-Fi driver locked up and took it offline for almost three days, I added a watchdog that checks the network every minute and repairs the link.</p>
+          <p class="stack">Ubuntu, Docker, Frigate, Tailscale</p>
+        </article>
+        <article>
+          <h3>Hubitat smart home hub</h3>
+          <p>About 20 lights and plugs on a local hub, with custom rules for lighting, locks, presence and scenes that keep working without internet. It leaked memory until Alexa stopped working, so a small app now restarts it when memory runs low.</p>
+          <p class="stack">Hubitat Elevation, Groovy, Zigbee</p>
+        </article>
+        <article>
+          <h3>Ambient TV lighting</h3>
+          <p>A Raspberry Pi reads the colors at the edges of the picture and drives an LED strip behind the TV to match them.</p>
+          <p class="stack">Raspberry Pi, HyperHDR</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section id="experience" class="section">
-    <div class="section-inner">
-      <p class="eyebrow fade-in">// 01: EXPERIENCE</p>
-      <h2 class="section-title fade-in">Where I've Worked</h2>
-
-      <div class="timeline">
-
-        <article class="timeline-item fade-in">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-head">
-              <h3>Infrastructure Operations Intern</h3>
-              <span class="timeline-date">May 2026 – Aug 2026</span>
-            </div>
-            <p class="timeline-org">Cox Enterprises · Sandy Springs, GA</p>
-            <ul class="timeline-bullets">
-              <li>Built PySpark/Python notebooks in Microsoft Fabric to transform data across lakehouses for enterprise reporting.</li>
-              <li>Developed REST APIs connecting internal Cox systems and databases, powering a Power BI cost dashboard across 4 data sources.</li>
-              <li>Contributed to enterprise AI adoption initiatives, building Copilot Studio agents and Power Automate flows for internal teams.</li>
-            </ul>
+  <section id="experience" class="experience">
+    <div class="wrap">
+      <h2>Experience and education</h2>
+      <div class="jobs">
+        <article class="job">
+          <div>
+            <h3>Cox LEAD rotational program</h3>
+            <p>Cox Enterprises, Atlanta, GA</p>
+            <p>Starts June 2027</p>
           </div>
+          <ul>
+            <li>Full-time after graduation.</li>
+          </ul>
         </article>
-
-        <article class="timeline-item fade-in">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-head">
-              <h3>Regent (Chapter President)</h3>
-              <span class="timeline-date">Dec 2025 – Present</span>
-            </div>
-            <p class="timeline-org">Theta Tau, Zeta Delta Chapter · Columbia, SC</p>
-            <ul class="timeline-bullets">
-              <li>Lead a 40+ member professional engineering fraternity: recruitment, national compliance, chapter finances, and events.</li>
-              <li>Built and maintain the chapter's brother portal, with Firebase auth, role-based access, and live voting used for chapter decisions.</li>
-              <li>Drafted national award submissions across website, philanthropy, and service.</li>
-            </ul>
+        <article class="job">
+          <div>
+            <h3>Infrastructure Operations Intern</h3>
+            <p>Cox Enterprises, Sandy Springs, GA</p>
+            <p>May 2026 – Aug 2026</p>
           </div>
+          <ul>
+            <li>Built PySpark/Python notebooks in Microsoft Fabric to transform data across lakehouses for enterprise reporting.</li>
+            <li>Developed REST APIs connecting internal Cox systems and databases, powering a Power BI cost dashboard across 4 data sources.</li>
+            <li>Contributed to enterprise AI adoption initiatives, building Copilot Studio agents and Power Automate flows for internal teams.</li>
+          </ul>
         </article>
-
-        <article class="timeline-item fade-in">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-head">
-              <h3>Systems Engineering Intern</h3>
-              <span class="timeline-date">May 2025 – Aug 2025</span>
-            </div>
-            <p class="timeline-org">Golden Code Development · Atlanta, GA</p>
-            <ul class="timeline-bullets">
-              <li>Sole intern for a private software consultancy specializing in system development.</li>
-              <li>Automated system setup and server security using Ansible, Docker, and iptables, including firewall configuration and WireGuard/Defguard VPN deployment.</li>
-              <li>Deployed internal web systems with KVM virtualization and Docker-based website integration.</li>
-            </ul>
+        <article class="job">
+          <div>
+            <h3>Regent (Chapter President)</h3>
+            <p>Theta Tau, Zeta Delta Chapter, Columbia, SC</p>
+            <p>Dec 2025 – Dec 2026</p>
           </div>
+          <ul>
+            <li>Led an 80+ member professional engineering fraternity: recruitment, national compliance, chapter finances, and events.</li>
+            <li>Built and maintain the chapter's brother portal, with Firebase auth, role-based access, and live voting used for chapter decisions.</li>
+            <li>Drafted national award submissions across website, philanthropy, and service.</li>
+          </ul>
         </article>
-
-        <article class="timeline-item fade-in">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-head">
-              <h3>IT Intern</h3>
-              <span class="timeline-date">May 2025 – Aug 2025</span>
-            </div>
-            <p class="timeline-org">Strategic Benefits Advisors · Atlanta, GA</p>
-            <ul class="timeline-bullets">
-              <li>Upgraded seven conference rooms using Cisco Roombars and speaker systems.</li>
-              <li>Sourced and installed technology solutions for employee workstations.</li>
-            </ul>
+        <article class="job">
+          <div>
+            <h3>Systems Engineering Intern</h3>
+            <p>Golden Code Development, Atlanta, GA</p>
+            <p>May 2025 – Aug 2025</p>
           </div>
+          <ul>
+            <li>Sole intern for a private software consultancy specializing in system development.</li>
+            <li>Automated system setup and server security using Ansible, Docker, and iptables, including firewall configuration and WireGuard/Defguard VPN deployment.</li>
+            <li>Deployed internal web systems with KVM virtualization and Docker-based website integration.</li>
+          </ul>
         </article>
-
-        <article class="timeline-item fade-in">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-head">
-              <h3>Ambassador &amp; Social Media Intern</h3>
-              <span class="timeline-date">Sep 2024 – Present</span>
-            </div>
-            <p class="timeline-org">Molinaroli College of Engineering &amp; Computing · Columbia, SC</p>
-            <ul class="timeline-bullets">
-              <li>Film and edit roughly 5 videos a month for the college's Instagram and Facebook channels.</li>
-              <li>Manage the college's social media accounts and create engaging content for prospective students.</li>
-              <li>Report to the Director of Outreach for MCEC.</li>
-            </ul>
+        <article class="job">
+          <div>
+            <h3>IT Intern</h3>
+            <p>Strategic Benefits Advisors, Atlanta, GA</p>
+            <p>May 2025 – Aug 2025</p>
           </div>
+          <ul>
+            <li>Upgraded seven conference rooms using Cisco Roombars and speaker systems.</li>
+            <li>Sourced and installed technology solutions for employee workstations.</li>
+          </ul>
         </article>
-
-        <article class="timeline-item fade-in">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-head">
-              <h3>Production Manager / A/V Tech</h3>
-              <span class="timeline-date">Sep 2023 – Mar 2025</span>
-            </div>
-            <p class="timeline-org">Russell House, University of South Carolina · Columbia, SC</p>
-            <ul class="timeline-bullets">
-              <li>Ran sound, lighting, and Tricaster video switching for roughly 3 campus events a week.</li>
-              <li>Produced livestreams for university events end to end, from camera setup to broadcast.</li>
-            </ul>
+        <article class="job">
+          <div>
+            <h3>Ambassador &amp; Social Media Intern</h3>
+            <p>Molinaroli College of Engineering &amp; Computing, Columbia, SC</p>
+            <p>Sep 2024 – Present</p>
           </div>
+          <ul>
+            <li>Film and edit roughly 5 videos a month for the college's Instagram and Facebook channels.</li>
+            <li>Manage the college's social media accounts and create engaging content for prospective students.</li>
+            <li>Report to the Director of Outreach for MCEC.</li>
+          </ul>
         </article>
-
+        <article class="job">
+          <div>
+            <h3>Production Manager / A/V Tech</h3>
+            <p>Russell House, University of South Carolina, Columbia, SC</p>
+            <p>Sep 2023 – Mar 2025</p>
+          </div>
+          <ul>
+            <li>Ran sound, lighting, and Tricaster video switching for roughly 3 campus events a week.</li>
+            <li>Produced livestreams for university events end to end, from camera setup to broadcast.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div>
+            <h3>B.S.E. Computer Engineering</h3>
+            <p>University of South Carolina, Columbia, SC</p>
+            <p>Graduating May 2027</p>
+          </div>
+          <ul>
+            <li>AI concentration, electrical engineering minor.</li>
+            <li>Eagle Scout.</li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ============ PROJECTS ============ -->
-  <section id="projects" class="section">
-    <div class="section-inner">
-      <p class="eyebrow fade-in">// 02: PROJECTS</p>
-      <h2 class="section-title fade-in">Things I've Built</h2>
-      <p class="section-lede fade-in">Click any project for the full writeup, photos, and video.</p>
-
-      <div class="project-grid">
-
-        <!-- PROJECT: Modern Telegraph Relay System -->
-        <article class="project-card fade-in" data-modal="telegraph" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Modern Telegraph Relay System">
-          <div class="project-thumb project-thumb-img">
-            <img src="assets/projects/telegraph/endpoint-circuit.png" alt="Modern Telegraph Relay System, labeled endpoint circuit">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">Modern Telegraph Relay System</h3>
-            <p class="project-stack">Nucleo-G474RE · C++ · Embedded Firmware · ELCT 201 Capstone</p>
-            <p class="project-desc">
-              Bidirectional Morse code relay bridging two isolated open-drain bus segments. Iterated
-              through 3 firmware designs after diagnosing a feedback-loop failure, landing on a
-              store-and-forward architecture with 320µs per-hop relay overhead.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">C++</span>
-              <span class="spec-chip">Embedded Systems</span>
-              <span class="spec-chip">STM32</span>
-              <span class="spec-chip">Firmware</span>
-              <span class="spec-chip">Digital Logic</span>
-            </div>
-            <div class="project-footer">
-              <a class="project-link" href="https://github.com/jackschmitt/telegraph" target="_blank" rel="noopener">GitHub &rarr;</a>
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: PCB Temperature Sensor -->
-        <article class="project-card fade-in" data-modal="pcb-sensor" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for PCB Temperature Sensor">
-          <div class="project-thumb project-thumb-img">
-            <img src="assets/projects/pcb-sensor/pcb-3d-render.png" alt="PCB Temperature Sensor, 3D KiCAD render">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">PCB Temperature Sensor: Food Warming Mat Monitor</h3>
-            <p class="project-stack">KiCAD · LTspice · Thermistor Voltage Divider · ELCT 201</p>
-            <p class="project-desc">
-              Designed, simulated, fabricated, and tested a 4-threshold temperature sensor circuit on a
-              custom PCB, from component-level calculations through soldered hardware validation.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">PCB Design</span>
-              <span class="spec-chip">KiCAD</span>
-              <span class="spec-chip">LTspice</span>
-              <span class="spec-chip">Analog Circuits</span>
-              <span class="spec-chip">Soldering</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Volunteer Coordination Platform -->
-        <article class="project-card fade-in" data-modal="volunteer-platform" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Volunteer Coordination Platform">
-          <div class="project-thumb" aria-hidden="true"><span>IMG</span></div>
-          <div class="project-body">
-            <div class="project-title-row">
-              <h3 class="project-title">Volunteer Coordination Platform</h3>
-              <span class="badge badge-progress">In Progress</span>
-            </div>
-            <p class="project-stack">React 19 · Azure Functions · Cosmos DB · Python</p>
-            <p class="project-desc">
-              Full-stack volunteer platform for a corporate bootcamp program. React frontend with
-              QR-based event check-in and MapLibre maps, Python Azure Functions backend over a Cosmos DB
-              NoSQL store, deployed through two GitHub Actions pipelines.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">React</span>
-              <span class="spec-chip">Azure</span>
-              <span class="spec-chip">Python</span>
-              <span class="spec-chip">Cosmos DB</span>
-              <span class="spec-chip">CI/CD</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Theta Tau Chapter Portal -->
-        <article class="project-card fade-in" data-modal="theta-tau" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Theta Tau Chapter Portal">
-          <div class="project-thumb project-thumb-img">
-            <img src="assets/projects/theta-tau/homepage.jpg" alt="Theta Tau chapter portal homepage">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">Theta Tau Chapter Portal</h3>
-            <p class="project-stack">Firebase · GitHub Pages · JavaScript</p>
-            <p class="project-desc">
-              Chapter website with a Firebase Realtime Database backend, role-based auth, and live voting.
-              Open source and actively maintained.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">Open Source</span>
-              <span class="spec-chip">Actively Maintained</span>
-            </div>
-            <div class="project-footer">
-              <a class="project-link" href="https://thetatauzd.org" target="_blank" rel="noopener">thetatauzd.org &rarr;</a>
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Self-Hosted NVR with AI Object Detection -->
-        <article class="project-card fade-in" data-modal="nvr" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Self-Hosted NVR with AI Object Detection">
-          <div class="project-thumb" aria-hidden="true"><span>IMG</span></div>
-          <div class="project-body">
-            <div class="project-title-row">
-              <h3 class="project-title">Self-Hosted NVR with AI Object Detection</h3>
-              <span class="badge badge-progress">In Progress</span>
-            </div>
-            <p class="project-stack">Frigate · Docker · RTSP</p>
-            <p class="project-desc">
-              Self-hosted network video recorder integrating RTSP cameras with real-time AI object detection.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">Real-Time Inference</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Autonomous Robot Navigation -->
-        <article class="project-card fade-in" data-modal="duckiebot" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Autonomous Robot Navigation">
-          <div class="project-thumb project-thumb-img">
-            <img src="https://img.youtube.com/vi/XKx29BpsUXA/maxresdefault.jpg" alt="Duckiebot autonomous navigation demo">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">Autonomous Robot Navigation</h3>
-            <p class="project-stack">Duckiebot · ROS · Docker · PID Control</p>
-            <p class="project-desc">
-              Implemented PID control for autonomous robot navigation on a Duckiebot platform.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">PID Control</span>
-              <span class="spec-chip">ROS</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Christmas Light Show -->
-        <article class="project-card fade-in" data-modal="christmas-lights" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Christmas Light Show">
-          <div class="project-thumb project-thumb-img">
-            <img src="assets/projects/christmas-lights/award.jpg" alt="Christmas Light Show, Best Use of Lights award">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">Christmas Light Show</h3>
-            <p class="project-stack">Raspberry Pi · Holiday Lighting Controller</p>
-            <p class="project-desc">
-              Raspberry Pi-driven holiday light display wired through relay-controlled circuits, synced
-              to an FM broadcast. Won "Best Use of Lights" in the neighborhood's holiday contest.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">Raspberry Pi</span>
-              <span class="spec-chip">Python</span>
-              <span class="spec-chip">Home Automation</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Magic Mirror -->
-        <article class="project-card fade-in" data-modal="magic-mirror" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Magic Mirror">
-          <div class="project-thumb project-thumb-img">
-            <img src="assets/projects/magic-mirror/mirror-display.jpg" alt="Magic Mirror, live display showing time and weather">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">Magic Mirror</h3>
-            <p class="project-stack">Raspberry Pi · Two-Way Mirror Display</p>
-            <p class="project-desc">
-              Smart mirror built into a stained wood frame: two-way mirror glass over a repurposed
-              monitor, driven by a Raspberry Pi, showing live time and weather.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">Raspberry Pi</span>
-              <span class="spec-chip">Two-Way Mirror</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Ambilight TV -->
-        <article class="project-card fade-in" data-modal="ambilight-tv" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Ambilight TV">
-          <div class="project-thumb" aria-hidden="true"><span>IMG</span></div>
-          <div class="project-body">
-            <h3 class="project-title">Ambilight TV</h3>
-            <p class="project-stack">Raspberry Pi · HyperHDR · LED Strips</p>
-            <p class="project-desc">
-              DIY ambient backlighting for a TV: a Raspberry Pi running HyperHDR captures the edges of
-              the video feed in real time and drives an LED strip behind the screen to match.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">Raspberry Pi</span>
-              <span class="spec-chip">HyperHDR</span>
-              <span class="spec-chip">LED Strips</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Hubitat Smart Home -->
-        <article class="project-card fade-in" data-modal="hubitat-smart-home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Hubitat Smart Home">
-          <div class="project-thumb" aria-hidden="true"><span>IMG</span></div>
-          <div class="project-body">
-            <h3 class="project-title">Hubitat Smart Home</h3>
-            <p class="project-stack">Hubitat Elevation · Groovy</p>
-            <p class="project-desc">
-              Local-first home automation on a Hubitat Elevation hub, with custom Groovy rules driving
-              lighting, locks, presence detection, and scenes.
-            </p>
-            <div class="project-specs">
-              <span class="spec-chip">Hubitat Elevation</span>
-              <span class="spec-chip">Groovy</span>
-              <span class="spec-chip">Home Automation</span>
-            </div>
-            <div class="project-footer">
-              <span class="project-cta">View details &rarr;</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT: Raspberry Pi Security Camera -->
-      </div>
+  <section id="skills" class="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Electrical</dt>
+        <dd>VHDL, Verilog, SystemVerilog, SPICE, LTSpice, Digital Logic, PCB Design (KiCAD), Quartus II, Mbed OS, STM32duino</dd>
+        <dt>Programming</dt>
+        <dd>C, C++, Java, Python, MATLAB, Assembly (MIPS/ARM/x86/RISC-V), HTML, CSS, JavaScript, Bash, .NET/C#, JSON, Groovy</dd>
+        <dt>Systems</dt>
+        <dd>Linux, Docker, Ansible, KVM/QEMU, Firebase, Git, ROS, iptables, WireGuard/Defguard, Node.js, PostgreSQL, ffmpeg, mediamtx, Wireshark, WSL2</dd>
+        <dt>Cloud &amp; AI</dt>
+        <dd>Microsoft Fabric, Copilot Studio, Power Automate, Power BI, Azure, Microsoft Office Suite</dd>
+        <dt>Creative &amp; Media</dt>
+        <dd>Adobe Premiere, Adobe Photoshop, Adobe Creative Cloud, CapCut, Tricaster</dd>
+        <dt>Hardware</dt>
+        <dd>Raspberry Pi, ESP32, ARM Nucleo (STM32), Hubitat Elevation</dd>
+      </dl>
     </div>
   </section>
-
-  <!-- ============ SKILLS ============ -->
-  <section id="skills" class="section">
-    <div class="section-inner">
-      <p class="eyebrow fade-in">// 03: SKILLS</p>
-      <h2 class="section-title fade-in">Toolset</h2>
-
-      <div class="skills-grid">
-
-        <div class="skill-card fade-in">
-          <h3 class="skill-cat">Electrical</h3>
-          <div class="skill-tags">
-            <span>VHDL</span><span>Verilog</span><span>SystemVerilog</span><span>SPICE</span>
-            <span>LTSpice</span><span>Digital Logic</span><span>PCB Design (KiCAD)</span><span>Quartus II</span>
-            <span>Mbed OS</span><span>STM32duino</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in">
-          <h3 class="skill-cat">Programming</h3>
-          <div class="skill-tags">
-            <span>C</span><span>C++</span><span>Java</span><span>Python</span><span>MATLAB</span>
-            <span>Assembly (MIPS/ARM/x86)</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
-            <span>Bash</span><span>.NET/C#</span><span>JSON</span><span>Groovy</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in">
-          <h3 class="skill-cat">Systems</h3>
-          <div class="skill-tags">
-            <span>Linux</span><span>Docker</span><span>Ansible</span><span>KVM/QEMU</span>
-            <span>Firebase</span><span>Git</span><span>ROS</span><span>iptables</span>
-            <span>WireGuard/Defguard</span><span>Node.js</span><span>PostgreSQL</span>
-            <span>ffmpeg</span><span>mediamtx</span><span>Wireshark</span><span>WSL2</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in">
-          <h3 class="skill-cat">Cloud &amp; AI</h3>
-          <div class="skill-tags">
-            <span>Copilot Studio</span><span>Power Automate</span><span>Power BI</span>
-            <span>Azure</span><span>Microsoft Office Suite</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in">
-          <h3 class="skill-cat">Creative &amp; Media</h3>
-          <div class="skill-tags">
-            <span>Adobe Premiere</span><span>Adobe Photoshop</span><span>Adobe Creative Cloud</span>
-            <span>CapCut</span><span>Tricaster</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in">
-          <h3 class="skill-cat">Hardware</h3>
-          <div class="skill-tags">
-            <span>Raspberry Pi</span><span>ESP32</span><span>ARM Nucleo (STM32)</span>
-            <span>Hubitat Elevation</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ RESUME ============ -->
-  <section id="resume" class="section">
-    <div class="section-inner">
-      <p class="eyebrow fade-in">// 04: RESUME</p>
-      <h2 class="section-title fade-in">Résumé</h2>
-
-      <div class="resume-card fade-in">
-        <div class="resume-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <path d="M14 2v6h6"/>
-            <line x1="8" y1="13" x2="16" y2="13"/>
-            <line x1="8" y1="17" x2="16" y2="17"/>
-            <line x1="8" y1="9" x2="10" y2="9"/>
-          </svg>
-        </div>
-        <div class="resume-text">
-          <h3>Jack Schmitt's Résumé</h3>
-          <p>Full work history, coursework, and technical project detail in one PDF.</p>
-        </div>
-        <div class="resume-actions">
-          <a class="btn btn-primary" href="assets/resume/Jack_Schmitt_Resume.pdf" target="_blank" rel="noopener">View</a>
-          <a class="btn btn-ghost" href="assets/resume/Jack_Schmitt_Resume.pdf" download>Download</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section id="contact" class="section">
-    <div class="section-inner">
-      <p class="eyebrow fade-in">// 05: CONTACT</p>
-      <h2 class="section-title fade-in">Get In Touch</h2>
-      <p class="contact-lede fade-in">Open to full-time roles starting May 2027, and interesting embedded/AI projects. Reach out any time.</p>
-
-      <div class="contact-grid fade-in">
-        <a class="contact-card" href="mailto:jackschmitt7@gmail.com">
-          <span class="contact-label">Email</span>
-          <span class="contact-value">jackschmitt7@gmail.com</span>
-        </a>
-        <a class="contact-card" href="https://www.linkedin.com/in/john-schmitty" target="_blank" rel="noopener">
-          <span class="contact-label">LinkedIn</span>
-          <span class="contact-value">in/john-schmitty</span>
-        </a>
-        <a class="contact-card" href="https://github.com/jackschmitt" target="_blank" rel="noopener">
-          <span class="contact-label">GitHub</span>
-          <span class="contact-value">github.com/jackschmitt</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
 </main>
 
-<footer class="site-footer">
-  <div class="section-inner footer-inner">
-    <span>&copy; <span id="year"></span> Jack Schmitt</span>
-    <span class="footer-mono">Built from scratch · No framework</span>
+<footer id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:jackschmitt7@gmail.com">jackschmitt7@gmail.com</a>
+    <nav aria-label="Profiles">
+      <a href="https://www.linkedin.com/in/john-schmitty" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/jackschmitt" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </div>
 </footer>
 
-<!-- ============ PROJECT DETAIL MODAL ============ -->
-<div class="modal-overlay" id="project-modal" aria-hidden="true">
-  <div class="modal">
-    <button class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
-    <div class="modal-scroll">
-      <div class="modal-content" id="modal-content">
-        <!-- populated at runtime from the <template> elements below -->
-      </div>
-    </div>
+<dialog id="detail" class="detail" aria-labelledby="detail-title">
+  <button type="button" class="close" data-close>Close</button>
+  <div class="detail-body" id="detail-body"></div>
+</dialog>
+
+<dialog id="viewer" class="viewer" aria-label="Photo and video viewer">
+  <button type="button" class="close" data-close>Close</button>
+  <div class="stage" id="viewer-stage"></div>
+  <div class="bar">
+    <button type="button" id="viewer-prev">Previous</button>
+    <p id="viewer-caption" aria-live="polite"></p>
+    <button type="button" id="viewer-next">Next</button>
   </div>
-</div>
+</dialog>
 
-<!-- ============ GALLERY LIGHTBOX ============ -->
-<div class="lightbox-overlay" id="lightbox" aria-hidden="true">
-  <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">&times;</button>
-  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">&larr;</button>
-  <div class="lightbox-stage" id="lightbox-stage"></div>
-  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">&rarr;</button>
-  <p class="lightbox-caption" id="lightbox-caption"></p>
-  <p class="lightbox-counter" id="lightbox-counter"></p>
-</div>
+<!-- Project details, shown in the #detail dialog -->
+<template id="tpl-theta-tau">
+  <h2 id="detail-title">Theta Tau chapter portal</h2>
+  <p class="stack">JavaScript, Firebase, GitHub Pages</p>
+  <p><a href="https://thetatauzd.org" target="_blank" rel="noopener">thetatauzd.org</a></p>
 
-<!-- ============ PROJECT DETAIL TEMPLATES ============
-     Each <template> below is cloned into the modal when its matching
-     .project-card (data-modal="...") is clicked. Edit the content here
-     to update what shows up in the popout. Nothing else to touch.
-     Each real picture in a .modal-gallery is a <figure class="gallery-item">
-     with a <figcaption> caption underneath; unfilled placeholders (no
-     <img>/<iframe> yet) skip the figcaption. -->
+  <h3>Overview</h3>
+  <p>
+    The public site and member portal for my engineering fraternity, built on Firebase with role-based
+    sign-in. Members vote, log service hours, read minutes and check their standing in it. Since
+    December 2026 it is the chapter's official record. The code is open source.
+  </p>
+
+  <h3>Gallery</h3>
+  <div class="gallery">
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/homepage-2026.webp" alt="Public home page of thetatauzd.org"></div>
+      <figcaption class="cap">Public home page, December 2026</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/brother-view-voting.png" alt="Brother-facing voting interface with yes/no poll"></div>
+      <figcaption class="cap">Brother voting view</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/admin-view-voting.png" alt="Admin session control panel with poll queue and live results"></div>
+      <figcaption class="cap">Admin session control panel</figcaption>
+    </figure>
+  </div>
+</template>
 
 <template id="tpl-telegraph">
-  <p class="modal-eyebrow">Project / Embedded Systems</p>
-  <h2>Modern Telegraph Relay System</h2>
-  <p class="modal-subtitle">Nucleo-G474RE · C++ · Embedded Firmware · ELCT 201 Capstone</p>
-  <div class="modal-tags">
-    <span class="spec-chip">C++</span>
-    <span class="spec-chip">Embedded Systems</span>
-    <span class="spec-chip">STM32</span>
-    <span class="spec-chip">Firmware</span>
-    <span class="spec-chip">Digital Logic</span>
-  </div>
-  <a class="project-link" href="https://github.com/jackschmitt/telegraph" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+  <h2 id="detail-title">Telegraph relay</h2>
+  <p class="stack">C++, STM32 Nucleo-G474RE, NOR gates, MOSFETs</p>
+  <p><a href="https://github.com/jackschmitt/telegraph" target="_blank" rel="noopener">Code on GitHub</a></p>
 
-  <h3 class="modal-h3">Overview</h3>
+  <h3>Overview</h3>
   <p>
     A two-station Morse code telegraph system connected through two relay stations, built as a 4-person
     capstone project (team: Cole Kring, Heath McCullough, John Schmitt, Josh McGuire; ELCT 201,
@@ -660,23 +351,23 @@
     which is repeated down the chain through two relay stations and played on a buzzer at the receiving end.
   </p>
 
-  <h3 class="modal-h3">Relay Hardware: Open-Drain Bus Interface</h3>
+  <h3>Relay Hardware: Open-Drain Bus Interface</h3>
   <p>
     The relay stations bridge two isolated bus segments using an open-drain interface built around
     NOR-gate logic and MOSFET switching. Core components per relay node:
   </p>
-  <ul class="modal-list">
+  <ul class="list">
     <li><strong>Pull-up resistor (1kΩ) to 5V</strong> on each bus segment, holding the line HIGH when idle.</li>
     <li><strong>N-channel MOSFET (IRF540N),</strong> which pulls the bus LOW when the transmit signal is active, acting as the "assert" mechanism.</li>
     <li><strong>NOR gate (CD4001, quad 2-input NOR IC),</strong> which inverts the bus signal before it reaches the MCU input pin, and also drives the MOSFET gate from the MCU's output signal.</li>
     <li><strong>Blue LED indicator</strong> on each bus segment, wired in series with the pull-up, lighting when the bus goes LOW (hardware-driven, no firmware involvement needed for the indicator itself).</li>
   </ul>
 
-  <h3 class="modal-h3">Signal Behavior</h3>
+  <h3>Signal Behavior</h3>
   <pre class="code-block">MOSFET OFF (transmit low,  gate low)  -> pull-up holds bus HIGH  (idle)
 MOSFET ON  (transmit high, gate high) -> MOSFET pulls bus LOW   (active transmission)</pre>
 
-  <h3 class="modal-h3">Design Notes</h3>
+  <h3>Design Notes</h3>
   <p>
     <strong>Bus grounding:</strong> all relay nodes and both endpoints share a common ground, which is
     required for the open-drain scheme to work across isolated segments; voltage sensed on one side
@@ -689,7 +380,7 @@ MOSFET ON  (transmit high, gate high) -> MOSFET pulls bus LOW   (active transmis
     which is where the priority-checking logic in the relay firmware comes in.
   </p>
 
-  <h3 class="modal-h3">Design Iteration &amp; Performance</h3>
+  <h3>Design Iteration &amp; Performance</h3>
   <p>
     The firmware went through three major revisions after an early design surfaced a feedback-loop
     failure between relay stations. The final architecture uses a store-and-forward approach with a
@@ -707,238 +398,28 @@ MOSFET ON  (transmit high, gate high) -> MOSFET pulls bus LOW   (active transmis
     </table>
   </div>
 
-  <h3 class="modal-h3">Gallery</h3>
-  <div class="modal-gallery">
+  <h3>Gallery</h3>
+  <div class="gallery">
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/telegraph/endpoint-circuit.png" alt="Complete endpoint circuit on breadboard, labeled with pull-up resistor, button, MOSFET, NOR gate, and buzzer"></div>
-      <figcaption class="gallery-caption">Complete endpoint circuit, labeled: pull-up resistor, MOSFET, NOR gate, buzzer</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/telegraph/endpoint-circuit.png" alt="Complete endpoint circuit on breadboard, labeled with pull-up resistor, button, MOSFET, NOR gate, and buzzer"></div>
+      <figcaption class="cap">Complete endpoint circuit, labeled: pull-up resistor, MOSFET, NOR gate, buzzer</figcaption>
     </figure>
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/telegraph/protoboard-front-back.png" alt="Final soldered protoboard, front and back"></div>
-      <figcaption class="gallery-caption">Final soldered protoboard, front and back</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/telegraph/protoboard-front-back.png" alt="Final soldered protoboard, front and back"></div>
+      <figcaption class="cap">Final soldered protoboard, front and back</figcaption>
     </figure>
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/telegraph/open-drain-schematic.png" alt="Open-drain bus interface schematic with pull-ups, NOR gates, and MOSFETs"></div>
-      <figcaption class="gallery-caption">Open-drain bus interface schematic</figcaption>
-    </figure>
-  </div>
-</template>
-
-<template id="tpl-pcb-sensor">
-  <p class="modal-eyebrow">Project / PCB Design</p>
-  <h2>PCB Temperature Sensor: Food Warming Mat Monitor</h2>
-  <p class="modal-subtitle">KiCAD · LTspice · Thermistor Voltage Divider · ELCT 201</p>
-  <div class="modal-tags">
-    <span class="spec-chip">PCB Design</span>
-    <span class="spec-chip">KiCAD</span>
-    <span class="spec-chip">LTspice</span>
-    <span class="spec-chip">Analog Circuits</span>
-    <span class="spec-chip">Soldering</span>
-  </div>
-
-  <h3 class="modal-h3">Overview</h3>
-  <p>
-    A four-threshold temperature sensor circuit designed for a food warming mat application, built
-    end-to-end: schematic design, LTspice simulation, PCB fabrication in KiCAD, and hardware validation.
-    Solo project (ELCT 201, University of South Carolina).
-  </p>
-
-  <h3 class="modal-h3">Circuit Design</h3>
-  <p>
-    An NTC thermistor in series with a 10kΩ bias resistor forms a voltage divider; as temperature rises,
-    thermistor resistance drops, and the sensor voltage rises. That voltage feeds the non-inverting
-    inputs of four LM324 op-amp comparators, each with an independently set reference voltage. When
-    sensor voltage exceeds a given reference, that comparator output goes high and lights an LED through
-    a 333Ω current-limiting resistor.
-  </p>
-  <p>Four thresholds selected: 30°C (room-safe), 45°C (warm serving), 60°C (hot serving), 75°C (overheat warning).</p>
-
-  <h3 class="modal-h3">Design Calculations</h3>
-  <p>Thermistor resistance at each threshold was calculated using the Steinhart-Hart approximation:</p>
-  <pre class="code-block">R_Temp = exp( ln(R_25C) - B_val x (1/T_25C - 1/T_Temp) )
-B_val  = 3977
-R_25C  = 10kΩ</pre>
-  <p>Reference voltages were matched to sensor voltages at each threshold using standard 5% resistor values:</p>
-  <div class="table-scroll">
-    <table class="data-table">
-      <thead><tr><th>Temp</th><th>Sensor V</th><th>Ref V</th><th>Upper R</th><th>Lower R</th></tr></thead>
-      <tbody>
-        <tr><td>30°C</td><td>2.774V</td><td>2.778V</td><td>1200Ω</td><td>1500Ω</td></tr>
-        <tr><td>45°C</td><td>3.491V</td><td>3.493V</td><td>2200Ω</td><td>5100Ω</td></tr>
-        <tr><td>60°C</td><td>4.012V</td><td>4.015V</td><td>2700Ω</td><td>11000Ω</td></tr>
-        <tr><td>75°C</td><td>4.358V</td><td>4.359V</td><td>1000Ω</td><td>6800Ω</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h3 class="modal-h3">PCB Design Process</h3>
-  <p>
-    Designed in KiCAD 7.0: schematic capture, electrical rules check (ERC) verification, then PCB
-    layout. A single LM324 quad op-amp (DIP-14) implements all four comparators. Ground plane applied to
-    the bottom copper layer for low-impedance ground reference; signal traces routed on the top copper
-    layer. Final board: 5.49" x 2.58", quoted at $70.75 for three boards via OSH Park.
-  </p>
-
-  <h3 class="modal-h3">Simulation (LTspice)</h3>
-  <p>
-    Verified the full circuit topology before fabrication; thermistor modeled as a fixed resistor at
-    each design temperature. Confirmed comparators trigger sequentially as temperature rises: only the
-    first LED at 30°C, all four LEDs active by 75°C.
-  </p>
-
-  <h3 class="modal-h3">Hardware Results</h3>
-  <div class="table-scroll">
-    <table class="data-table">
-      <thead><tr><th>Threshold</th><th>Designed V</th><th>Measured V</th><th>Error</th></tr></thead>
-      <tbody>
-        <tr><td>30°C (D1)</td><td>2.778V</td><td>2.6V</td><td>6.4%</td></tr>
-        <tr><td>45°C (D2)</td><td>3.493V</td><td>3.4V</td><td>2.7%</td></tr>
-        <tr><td>60°C (D3)</td><td>4.015V</td><td>3.9V</td><td>2.9%</td></tr>
-        <tr><td>75°C (D4)</td><td>4.359V</td><td>4.2V</td><td>3.6%</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>
-    The 30°C threshold showed the largest deviation (6.4%), attributed to resistor tolerance stacking in
-    the R6/R7 divider: outside individual ±5% resistor tolerance but still an acceptable calibration
-    offset for the application (about a 3 to 4°C shift). The remaining three thresholds fell within the
-    5% tolerance budget.
-  </p>
-
-  <h3 class="modal-h3">Power Analysis</h3>
-  <p>
-    Estimated current draw: about 3mA (no LEDs), 21mA (2 LEDs), 39mA (4 LEDs). Estimated battery life from
-    3 series AA cells (900mAh): about 23 hours under full load, 300 hours idle.
-  </p>
-
-  <h3 class="modal-h3">Key Takeaways</h3>
-  <p>
-    The full engineering design cycle: component-level calculation &rarr; simulation &rarr; PCB
-    fabrication &rarr; hardware validation &rarr; calibration analysis, with a real, quantified
-    discrepancy between designed and measured values, and a working root-cause explanation (resistor
-    tolerance stacking).
-  </p>
-
-  <h3 class="modal-h3">Gallery</h3>
-  <div class="modal-gallery">
-    <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/pcb-sensor/schematic.png" alt="KiCAD schematic of the food warming mat temperature sensor circuit"></div>
-      <figcaption class="gallery-caption">KiCAD schematic of the sensor circuit</figcaption>
-    </figure>
-    <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/pcb-sensor/pcb-3d-render.png" alt="KiCAD 3D viewer render of the completed PCB layout"></div>
-      <figcaption class="gallery-caption">3D render of the completed PCB</figcaption>
-    </figure>
-  </div>
-</template>
-
-<template id="tpl-volunteer-platform">
-  <p class="modal-eyebrow">Project / Full-Stack <span class="badge badge-progress">In Progress</span></p>
-  <h2>Volunteer Coordination Platform</h2>
-  <p class="modal-subtitle">React 19 · Azure Functions · Cosmos DB · Python</p>
-  <div class="modal-tags">
-    <span class="spec-chip">React</span>
-    <span class="spec-chip">Azure</span>
-    <span class="spec-chip">Python</span>
-    <span class="spec-chip">Cosmos DB</span>
-    <span class="spec-chip">CI/CD</span>
-  </div>
-
-  <h3 class="modal-h3">Overview</h3>
-  <p>
-    A full-stack volunteer coordination platform built for a corporate bootcamp program: event
-    scheduling, QR-based check-in, and volunteer coordination across a layered architecture. A React
-    frontend (with MapLibre for event maps) talks to an Azure Functions API, which sits on top of a
-    Python service layer backed by a Cosmos DB NoSQL store.
-  </p>
-
-  <h3 class="modal-h3">Architecture</h3>
-  <p>
-    Frontend to API to service layer to database: the React 19 frontend calls an Azure Functions API,
-    which delegates business logic to a Python service layer, which reads and writes to Cosmos DB.
-    Deployed through two separate GitHub Actions pipelines.
-  </p>
-</template>
-
-<template id="tpl-theta-tau">
-  <p class="modal-eyebrow">Project / Web Development</p>
-  <h2>Theta Tau Chapter Portal</h2>
-  <p class="modal-subtitle">Firebase · GitHub Pages · JavaScript</p>
-  <div class="modal-tags">
-    <span class="spec-chip">Open Source</span>
-    <span class="spec-chip">Actively Maintained</span>
-  </div>
-  <a class="project-link" href="https://thetatauzd.org" target="_blank" rel="noopener">thetatauzd.org &rarr;</a>
-
-  <h3 class="modal-h3">Overview</h3>
-  <p>
-    Chapter website for Theta Tau, built with a Firebase Realtime Database backend, role-based auth, and
-    live voting for chapter decisions. Open source and actively maintained.
-  </p>
-
-  <h3 class="modal-h3">Gallery</h3>
-  <div class="modal-gallery">
-    <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/theta-tau/homepage.jpg" alt="Theta Tau chapter portal homepage"></div>
-      <figcaption class="gallery-caption">Chapter portal homepage</figcaption>
-    </figure>
-    <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/theta-tau/brother-view-voting.png" alt="Brother-facing voting interface with yes/no poll"></div>
-      <figcaption class="gallery-caption">Brother voting view</figcaption>
-    </figure>
-    <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/theta-tau/admin-view-voting.png" alt="Admin session control panel with poll queue and live results"></div>
-      <figcaption class="gallery-caption">Admin session control panel</figcaption>
-    </figure>
-  </div>
-</template>
-
-<template id="tpl-nvr">
-  <p class="modal-eyebrow">Project / Self-Hosted <span class="badge badge-progress">In Progress</span></p>
-  <h2>Self-Hosted NVR with AI Object Detection</h2>
-  <p class="modal-subtitle">Frigate · Docker · RTSP</p>
-  <div class="modal-tags">
-    <span class="spec-chip">Real-Time Inference</span>
-  </div>
-
-  <h3 class="modal-h3">Overview</h3>
-  <p>Self-hosted network video recorder integrating RTSP cameras with real-time AI object detection via Frigate, running in Docker.</p>
-</template>
-
-<template id="tpl-duckiebot">
-  <p class="modal-eyebrow">Project / Robotics</p>
-  <h2>Autonomous Robot Navigation</h2>
-  <p class="modal-subtitle">Duckiebot · ROS · Docker · PID Control</p>
-  <div class="modal-tags">
-    <span class="spec-chip">PID Control</span>
-    <span class="spec-chip">ROS</span>
-  </div>
-
-  <h3 class="modal-h3">Overview</h3>
-  <p>Implemented PID control for autonomous robot navigation on a Duckiebot platform running ROS in Docker.</p>
-
-  <h3 class="modal-h3">Gallery</h3>
-  <div class="modal-gallery">
-    <figure class="gallery-item gallery-video">
-      <div class="gallery-media">
-        <iframe src="https://www.youtube.com/embed/XKx29BpsUXA" title="Autonomous Robot Navigation (Duckiebot)" loading="lazy" allowfullscreen></iframe>
-      </div>
-      <figcaption class="gallery-caption">Autonomous navigation demo</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/telegraph/open-drain-schematic.png" alt="Open-drain bus interface schematic with pull-ups, NOR gates, and MOSFETs"></div>
+      <figcaption class="cap">Open-drain bus interface schematic</figcaption>
     </figure>
   </div>
 </template>
 
 <template id="tpl-christmas-lights">
-  <p class="modal-eyebrow">Project / Raspberry Pi</p>
-  <h2>Christmas Light Show</h2>
-  <p class="modal-subtitle">Raspberry Pi · Holiday Lighting Controller</p>
-  <div class="modal-tags">
-    <span class="spec-chip">Raspberry Pi</span>
-    <span class="spec-chip">Python</span>
-    <span class="spec-chip">Home Automation</span>
-  </div>
+  <h2 id="detail-title">Christmas light show</h2>
+  <p class="stack">Raspberry Pi, Python, 24 relays</p>
 
-  <h3 class="modal-h3">Overview</h3>
+  <h3>Overview</h3>
   <p>
     A Raspberry Pi-controlled holiday light display wired through three 8-channel relay boards driving
     individual mechanical relays for each lighting circuit, mounted on a custom-built plywood control
@@ -947,96 +428,94 @@ R_25C  = 10kΩ</pre>
     Branches Holiday Contest.
   </p>
 
-  <h3 class="modal-h3">Gallery</h3>
-  <div class="modal-gallery">
+  <h3>Gallery</h3>
+  <div class="gallery">
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/christmas-lights/wiring.jpg" alt="Relay control panel, three 8-channel relay boards wired to individual mechanical relays on plywood"></div>
-      <figcaption class="gallery-caption">Relay control panel, three 8-channel boards</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/christmas-lights/wiring.jpg" alt="Relay control panel, three 8-channel relay boards wired to individual mechanical relays on plywood"></div>
+      <figcaption class="cap">Relay control panel, three 8-channel boards</figcaption>
     </figure>
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/christmas-lights/award.jpg" alt="Best Use of Lights award sign, Branches Holiday Contest, tune to 104.5 FM"></div>
-      <figcaption class="gallery-caption">Best Use of Lights award, Branches Holiday Contest</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/christmas-lights/award.jpg" alt="Best Use of Lights award sign, Branches Holiday Contest, tune to 104.5 FM"></div>
+      <figcaption class="cap">Best Use of Lights award, Branches Holiday Contest</figcaption>
     </figure>
     <figure class="gallery-item gallery-video">
-      <div class="gallery-media">
-        <iframe src="https://www.youtube.com/embed/Uxf9yMQsREI" title="Christmas Light Show" loading="lazy" allowfullscreen></iframe>
+      <div class="media">
+        <img loading="lazy" src="https://img.youtube.com/vi/Uxf9yMQsREI/hqdefault.jpg" alt="Still from the light show video" data-video="https://www.youtube.com/embed/Uxf9yMQsREI" data-title="Christmas light show video">
       </div>
-      <figcaption class="gallery-caption">Light show video</figcaption>
+      <figcaption class="cap">Light show video</figcaption>
+    </figure>
+  </div>
+</template>
+
+<template id="tpl-carolina-campus">
+  <h2 id="detail-title">Carolina Campus</h2>
+  <p class="stack">three.js, Rapier, Vite, Node</p>
+
+  <h3>Overview</h3>
+  <p>
+    A browser game where you walk, drive or fly around the University of South Carolina campus and
+    downtown Columbia. The city is built from public map, elevation and aerial data, which a Node
+    script turns into chunks that load as you move. It is private while I work on it.
+  </p>
+
+  <h3>Gallery</h3>
+  <div class="gallery">
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/carolina-campus/state-house.webp" alt="The South Carolina State House at dusk in the game"></div>
+      <figcaption class="cap">The State House at dusk</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/carolina-campus/horseshoe.webp" alt="The Horseshoe seen from the street in the game"></div>
+      <figcaption class="cap">The Horseshoe</figcaption>
     </figure>
   </div>
 </template>
 
 <template id="tpl-magic-mirror">
-  <p class="modal-eyebrow">Project / Raspberry Pi</p>
-  <h2>Magic Mirror</h2>
-  <p class="modal-subtitle">Raspberry Pi · Two-Way Mirror Display</p>
-  <div class="modal-tags">
-    <span class="spec-chip">Raspberry Pi</span>
-    <span class="spec-chip">Two-Way Mirror</span>
-  </div>
+  <h2 id="detail-title">Magic mirror</h2>
+  <p class="stack">Raspberry Pi 3B+, MagicMirror²</p>
+  <p><a href="https://github.com/jackschmitt/MagicMirror" target="_blank" rel="noopener">Code on GitHub</a></p>
 
-  <h3 class="modal-h3">Overview</h3>
+  <h3>Overview</h3>
   <p>
     A smart mirror built into a stained wood frame, using two-way mirror glass mounted over a repurposed
     monitor. A Raspberry Pi drives the display behind the glass, showing live modules like time and
     weather. A physical toggle switch mounted on the frame controls power to the unit.
   </p>
 
-  <h3 class="modal-h3">Gallery</h3>
-  <div class="modal-gallery">
+  <h3>Gallery</h3>
+  <div class="gallery">
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/magic-mirror/mirror-display.jpg" alt="Magic mirror live display showing time and weather forecast"></div>
-      <figcaption class="gallery-caption">Live display: time, weather forecast</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/magic-mirror/mirror-display.jpg" alt="Magic mirror live display showing time and weather forecast"></div>
+      <figcaption class="cap">Live display: time, weather forecast</figcaption>
     </figure>
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/magic-mirror/mirror-internals.jpg" alt="Magic mirror internals: monitor, Raspberry Pi, and wiring inside the frame"></div>
-      <figcaption class="gallery-caption">Internals: Raspberry Pi, monitor, wiring</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/magic-mirror/mirror-internals.jpg" alt="Magic mirror internals: monitor, Raspberry Pi, and wiring inside the frame"></div>
+      <figcaption class="cap">Internals: Raspberry Pi, monitor, wiring</figcaption>
     </figure>
     <figure class="gallery-item">
-      <div class="gallery-media"><img src="assets/projects/magic-mirror/mirror-switch.jpg" alt="Stained wood frame corner with mounted power toggle switch and mirror glass"></div>
-      <figcaption class="gallery-caption">Frame detail with power switch</figcaption>
+      <div class="media"><img loading="lazy" src="assets/projects/magic-mirror/mirror-switch.jpg" alt="Stained wood frame corner with mounted power toggle switch and mirror glass"></div>
+      <figcaption class="cap">Frame detail with power switch</figcaption>
     </figure>
   </div>
 </template>
 
-<template id="tpl-ambilight-tv">
-  <p class="modal-eyebrow">Project / Raspberry Pi</p>
-  <h2>Ambilight TV</h2>
-  <p class="modal-subtitle">Raspberry Pi · HyperHDR · LED Strips</p>
-  <div class="modal-tags">
-    <span class="spec-chip">Raspberry Pi</span>
-    <span class="spec-chip">HyperHDR</span>
-    <span class="spec-chip">LED Strips</span>
+<template id="tpl-duckiebot">
+  <h2 id="detail-title">Self-driving Duckiebot</h2>
+  <p class="stack">ROS, Docker, Python</p>
+
+  <h3>Overview</h3>
+  <p>Implemented PID control for autonomous robot navigation on a Duckiebot platform running ROS in Docker.</p>
+
+  <h3>Gallery</h3>
+  <div class="gallery">
+    <figure class="gallery-item gallery-video">
+      <div class="media">
+        <img loading="lazy" src="assets/projects/duckiebot/lane-view.webp" alt="The robot camera view of its lane" data-video="https://www.youtube.com/embed/XKx29BpsUXA" data-title="Self-driving Duckiebot video">
+      </div>
+      <figcaption class="cap">Autonomous navigation demo</figcaption>
+    </figure>
   </div>
-
-  <h3 class="modal-h3">Overview</h3>
-  <p>
-    DIY ambient backlighting for a TV, similar to Philips Ambilight. A Raspberry Pi running HyperHDR
-    captures the color at the edges of the video feed in real time and drives an LED strip mounted
-    behind the screen to match, extending the picture's color into the room.
-  </p>
-  <!-- TODO: add more detail here: how the LED strip is mounted, capture source (HDMI splitter?
-       screen grabber?), and photos/video of it running. -->
-</template>
-
-<template id="tpl-hubitat-smart-home">
-  <p class="modal-eyebrow">Project / Home Automation</p>
-  <h2>Hubitat Smart Home</h2>
-  <p class="modal-subtitle">Hubitat Elevation · Groovy</p>
-  <div class="modal-tags">
-    <span class="spec-chip">Hubitat Elevation</span>
-    <span class="spec-chip">Groovy</span>
-    <span class="spec-chip">Home Automation</span>
-  </div>
-
-  <h3 class="modal-h3">Overview</h3>
-  <p>
-    Local-first home automation built on a Hubitat Elevation hub, chosen over cloud-dependent
-    alternatives to keep automations running even without internet access. Custom Groovy rules drive
-    lighting, smart locks, presence detection, and multi-device scenes.
-  </p>
-  <!-- TODO: add more detail here: which devices/protocols (Zigbee/Z-Wave?), specific automations or
-       scenes, and photos of the setup. -->
 </template>
 
 <script src="js/main.js"></script>
