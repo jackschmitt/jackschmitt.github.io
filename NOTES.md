@@ -1,45 +1,29 @@
 # Notes
 
-Open items pulled out of `index.html` so they stop shipping as inline comments
-on the live page. Nothing here is user-facing; it's just a running list of
-what still needs your input or a follow-up photo.
+Open items for the site. Nothing here is user-facing; it's a running list of what still needs
+Jack's input or a photo.
 
-## Projects — Christmas Light Show
+## Résumé
 
-- Update the card subtitle/tags to match the actual stack (e.g. xLights, Falcon Player, WLED).
-- Modal overview could use more detail: what software sequences the show, how audio sync works,
-  exact channel/prop count, and how the schedule is triggered.
+- Update the résumé: add Cox LEAD, take off the phone number. Then save the PDF as
+  `assets/resume/Jack_Schmitt_Resume.pdf` and add a Résumé link where the comment is in the hero
+  of `index.html`. There is no résumé link on the page until then.
 
-## Projects — Magic Mirror
+## Christmas light show
 
-- Update the card tags once you confirm the exact software/modules running the display.
-- Modal overview could use more detail: exact software/modules running the display (e.g.
-  MagicMirror2), how the frame was built, and what other modules it shows (calendar, news, etc.).
+- The write-up could say what software sequences the show, how the audio stays in sync, and how
+  the schedule is triggered.
 
-## Projects — Autonomous Robot Navigation (Duckiebot)
+## Magic mirror
 
-- Card thumbnail is currently the YouTube `maxresdefault` thumbnail for the demo video. If you'd
-  rather not depend on YouTube's thumbnail CDN, drop a local frame in `assets/projects/duckiebot/`
-  and swap the `<img src>` on the card.
+- The write-up could say how the frame was built and which modules it shows (calendar, news, etc.).
 
-## Projects — Self-Hosted NVR
+## Home camera server
 
-- Card thumbnail still needs a real screenshot.
-- Modal gallery was removed (it only had an empty placeholder). Once you have a Frigate dashboard
-  screenshot, add a `.modal-gallery` back to `#tpl-nvr` with a `Gallery` heading above it.
+- It is text only on the page. A Frigate dashboard screenshot would get it a frame, as long as it
+  shows no camera locations, hostnames or addresses.
 
-## Projects — PCB Temperature Sensor
+## Unused images
 
-- Modal gallery is missing a photo of the assembled/soldered board. The empty placeholder for it
-  was removed from the page; add a real `<figure class="gallery-item">` back in when you have one.
-
-## Resume
-
-- Drop the resume PDF at `assets/resume/Jack_Schmitt_Resume.pdf`. The resume card and the hero
-  "Download Résumé" button both already link to that path directly, no other changes needed once
-  the file is there.
-
-## Experience — Ambassador & Social Media Intern
-
-- This entry only has one bullet while every other entry has two or three. Need a second bullet
-  covering the ambassador side of the role (tours? panels? prospective student events?).
+- `assets/projects/theta-tau/homepage.jpg` is the old site and is no longer used.
+- `assets/projects/pcb-sensor/`: the temperature sensor board was taken off the site.
