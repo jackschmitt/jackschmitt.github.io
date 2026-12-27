@@ -30,6 +30,4 @@ Jack's input or a photo.
 
 ## Unused images
 
-- `assets/projects/theta-tau/brother-view-voting.png` and `admin-view-voting.png` are the August voting pages, replaced in December 2026.
-- `assets/projects/theta-tau/homepage.jpg` is the old site and is no longer used.
 - `assets/frames/jack.webp` and `assets/headshot.png` are the blue polo photo, replaced by the suit photo.
