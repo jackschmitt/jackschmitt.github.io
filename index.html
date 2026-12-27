@@ -10,7 +10,9 @@
 <meta property="og:image" content="https://jackschmitt.github.io/assets/share.jpg">
 <meta property="og:url" content="https://jackschmitt.github.io/">
 
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&display=swap">
@@ -30,7 +32,7 @@
     <div class="intro">
       <div class="about">
         <h1>Jack <br>Schmitt</h1>
-        <p>Computer engineering senior at the University of South Carolina, with an AI concentration and an electrical engineering minor. I graduate in May 2027 and start the Cox LEAD rotational program in Atlanta that June.</p>
+        <p>Computer engineering senior at the University of South Carolina, with an AI concentration. I graduate in May 2027 and start the Cox LEAD rotational program in Atlanta that June.</p>
         <nav aria-label="Links">
           <a href="assets/resume/Jack_Schmitt_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
           <a href="mailto:jackschmitt7@gmail.com">Email</a>
@@ -52,8 +54,8 @@
       <!-- Frames and buttons open the <template id="tpl-..."> that matches their data-project -->
         <div class="row portal">
           <figure class="frame " data-project="theta-tau">
-            <div class="edge"><div class="mat"><img src="assets/projects/theta-tau/homepage-2026.webp" width="1280" height="800" loading="lazy" alt="Home page of thetatauzd.org"></div></div>
-            <figcaption>The public home page, December 2026</figcaption>
+            <div class="edge"><div class="mat"><img src="assets/projects/theta-tau/portal-session.webp" width="1600" height="1000" loading="lazy" alt="The portal page that runs a chapter vote, with the open poll, the count of votes in and the queue of polls"></div></div>
+            <figcaption>Running a chapter vote, shown with made-up data</figcaption>
           </figure>
           <div class="text">
             <h3>Theta Tau chapter portal</h3>
@@ -95,8 +97,8 @@
           </figure>
           <div class="text">
             <h3>Christmas light show</h3>
-            <p>A Raspberry Pi switches 24 relays in time with music, and an FM transmitter plays the song to cars outside. It won Best Use of Lights in the neighborhood contest.</p>
-            <p class="stack">Raspberry Pi, Python, 24 relays</p>
+            <p>An Arduino switches 24 relays in time with music, and an FM transmitter plays the song to cars outside. I mapped the patterns by hand in Vixen, a light show program. It won Best Use of Lights in the neighborhood contest.</p>
+            <p class="stack">Arduino, Vixen, 24 relays</p>
             <p class="links">
               <button type="button" data-project="christmas-lights" aria-haspopup="dialog" aria-label="See the project and video: Christmas light show">See the project and video</button>
             </p>
@@ -122,13 +124,65 @@
           </figure>
           <div class="text">
             <h3>Magic mirror</h3>
-            <p>Two-way glass in a stained wood frame, over a monitor that shows the time and weather. It still runs at home.</p>
+            <p>Two-way glass in a stained wood frame, over a monitor that shows the date, time, weather and forecast. It still runs at home.</p>
             <p class="stack">Raspberry Pi 3B+, MagicMirror²</p>
             <p class="links">
               <button type="button" data-project="magic-mirror" aria-haspopup="dialog" aria-label="See the full project: Magic mirror">See the full project</button>
               <a href="https://github.com/jackschmitt/MagicMirror" target="_blank" rel="noopener">Code on GitHub</a>
             </p>
           </div>
+        </div>
+        <div class="row cameras">
+          <figure class="frame" data-project="camera-server">
+            <div class="edge"><div class="mat"><img src="assets/projects/camera-server/review.webp" width="1600" height="828" loading="lazy" alt="A grid of camera clips where the server found a person, with every picture blurred"></div></div>
+            <figcaption>Clips where it found a person, blurred and with the times hidden</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Home camera server</h3>
+            <p>Three Wi-Fi cameras record to an old Acer laptop that also runs the object detection. Its Wi-Fi driver once locked up and took it offline for almost three days. A watchdog now checks the network every minute and repairs the link.</p>
+            <p class="stack">Ubuntu, Docker, Frigate, Tailscale</p>
+            <p class="links">
+              <button type="button" data-project="camera-server" aria-haspopup="dialog" aria-label="See the full project: Home camera server">See the full project</button>
+            </p>
+          </div>
+        </div>
+        <div class="row smash">
+          <figure class="frame">
+            <div class="edge"><div class="mat"><img src="assets/projects/car-smash/group-2026.webp" width="1280" height="853" loading="lazy" alt="About twenty people standing and sitting on a smashed car painted orange and purple"></div></div>
+            <figcaption>The 2026 event</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Clemson Car Smash</h3>
+            <p>Theta Tau paints a car in Clemson colors and students hit it with sledgehammers during rivalry week. I led the event in 2024, the year the chapter brought it back, and again in 2025. More than 500 people came each year, and the two events raised $800 for mental health at USC.</p>
+            <p class="stack">Project lead, 2024 and 2025</p>
+            <p class="links">
+              <a href="https://www.dailygamecock.com/article/2025/11/usc-students-take-out-their-rivalry-fueled-emotions-at-the-clemson-car-smash-news-levin" target="_blank" rel="noopener">My interview in The Daily Gamecock</a>
+            </p>
+          </div>
+        </div>
+        <div class="row videos">
+          <div class="text">
+            <h3>Videos for the college</h3>
+            <p>I film and edit about 5 videos a month for the Molinaroli College of Engineering and Computing. These are three of them.</p>
+          </div>
+          <figure class="frame is-video">
+            <a href="https://www.youtube.com/watch?v=HTgHRKf_wzM" target="_blank" rel="noopener" aria-label="Watch on YouTube: the computing majors explained">
+              <div class="edge"><div class="mat"><div class="media"><img src="assets/projects/college-videos/computing-majors.webp" width="640" height="480" loading="lazy" alt="A student in a Molinaroli College Ambassador sweatshirt in front of the engineering building"></div></div></div>
+            </a>
+            <figcaption>The computing majors explained, on YouTube</figcaption>
+          </figure>
+          <figure class="frame is-video">
+            <a href="https://www.instagram.com/p/DOrMed5Dnau/" target="_blank" rel="noopener" aria-label="Watch on Instagram: We left a mic on campus">
+              <div class="edge"><div class="mat"><div class="media"><img src="assets/projects/college-videos/open-mic.webp" width="640" height="480" loading="lazy" alt="A student next to a microphone stand, with the words We left a mic on campus"></div></div></div>
+            </a>
+            <figcaption>We left a mic on campus, on Instagram</figcaption>
+          </figure>
+          <figure class="frame is-video">
+            <a href="https://www.instagram.com/p/DfITM3uuSou/" target="_blank" rel="noopener" aria-label="Watch on Instagram: Halloween 2026">
+              <div class="edge"><div class="mat"><div class="media"><img src="assets/projects/college-videos/halloween.webp" width="640" height="480" loading="lazy" alt="A person with a pumpkin for a head sitting in an empty classroom"></div></div></div>
+            </a>
+            <figcaption>Halloween 2026, on Instagram</figcaption>
+          </figure>
         </div>
     </div>
   </section>
@@ -142,11 +196,6 @@
           <p>PID control that keeps a small robot in its lane.</p>
           <p class="stack">ROS, Docker, Python</p>
           <p class="links"><button type="button" data-project="duckiebot" aria-haspopup="dialog" aria-label="See the project and video: Self-driving Duckiebot">See the project and video</button></p>
-        </article>
-        <article>
-          <h3>Home camera server</h3>
-          <p>Three Wi-Fi cameras record to an old Acer laptop that also runs the object detection. When its Wi-Fi driver locked up and took it offline for almost three days, I added a watchdog that checks the network every minute and repairs the link.</p>
-          <p class="stack">Ubuntu, Docker, Frigate, Tailscale</p>
         </article>
         <article>
           <h3>Hubitat smart home hub</h3>
@@ -253,7 +302,7 @@
             <p>Graduating May 2027</p>
           </div>
           <ul>
-            <li>AI concentration, electrical engineering minor.</li>
+            <li>AI concentration.</li>
             <li>Eagle Scout.</li>
           </ul>
         </article>
@@ -322,18 +371,31 @@
   </p>
 
   <h3>Gallery</h3>
-  <div class="gallery">
+  <p>The portal pictures show the real pages with made-up names and numbers.</p>
+  <div class="gallery gallery--screens">
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/portal-session.webp" alt="The page that runs a chapter vote"></div>
+      <figcaption class="cap">Running a vote</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/portal-voting.webp" alt="A ballot with three choices"></div>
+      <figcaption class="cap">A member&rsquo;s ballot</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/portal-home.webp" alt="Portal home page with standing, quick links and forms"></div>
+      <figcaption class="cap">Member home page</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/portal-stats.webp" alt="Stats page with demerits, dues, attendance and service hours"></div>
+      <figcaption class="cap">A member&rsquo;s own record</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/portal-service.webp" alt="Service hours waiting for approval, with progress bars"></div>
+      <figcaption class="cap">Approving service hours</figcaption>
+    </figure>
     <figure class="gallery-item">
       <div class="media"><img loading="lazy" src="assets/projects/theta-tau/homepage-2026.webp" alt="Public home page of thetatauzd.org"></div>
       <figcaption class="cap">Public home page, December 2026</figcaption>
-    </figure>
-    <figure class="gallery-item">
-      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/brother-view-voting.png" alt="Brother-facing voting interface with yes/no poll"></div>
-      <figcaption class="cap">Brother voting view</figcaption>
-    </figure>
-    <figure class="gallery-item">
-      <div class="media"><img loading="lazy" src="assets/projects/theta-tau/admin-view-voting.png" alt="Admin session control panel with poll queue and live results"></div>
-      <figcaption class="cap">Admin session control panel</figcaption>
     </figure>
   </div>
 </template>
@@ -417,21 +479,24 @@ MOSFET ON  (transmit high, gate high) -> MOSFET pulls bus LOW   (active transmis
 
 <template id="tpl-christmas-lights">
   <h2 id="detail-title">Christmas light show</h2>
-  <p class="stack">Raspberry Pi, Python, 24 relays</p>
+  <p class="stack">Arduino, Vixen, 24 relays</p>
 
   <h3>Overview</h3>
   <p>
-    A Raspberry Pi-controlled holiday light display wired through three 8-channel relay boards driving
-    individual mechanical relays for each lighting circuit, mounted on a custom-built plywood control
-    panel. The show ran synced to an FM broadcast; visitors could tune their car radio to 104.5 FM to
-    hear music timed to the lights. It won <strong>"Best Use of Lights"</strong> in the neighborhood's
-    Branches Holiday Contest.
+    A holiday light display on 24 separately switched channels, set to music. The sequence runs on a
+    computer in Vixen, a light show program, which sends commands over USB to an Arduino. The Arduino
+    switches three 8-channel relay boards wired to outlets on a plywood control panel I built.
+  </p>
+  <p>
+    I mapped the patterns to the music by hand. Visitors could tune their car radio to 104.5 FM to hear
+    the song in time with the lights. The show won <strong>"Best Use of Lights"</strong> in the
+    neighborhood's Branches Holiday Contest.
   </p>
 
   <h3>Gallery</h3>
   <div class="gallery">
     <figure class="gallery-item">
-      <div class="media"><img loading="lazy" src="assets/projects/christmas-lights/wiring.jpg" alt="Relay control panel, three 8-channel relay boards wired to individual mechanical relays on plywood"></div>
+      <div class="media"><img loading="lazy" src="assets/projects/christmas-lights/wiring.jpg" alt="Relay control panel, three 8-channel relay boards wired to outlets on plywood"></div>
       <figcaption class="cap">Relay control panel, three 8-channel boards</figcaption>
     </figure>
     <figure class="gallery-item">
@@ -479,12 +544,29 @@ MOSFET ON  (transmit high, gate high) -> MOSFET pulls bus LOW   (active transmis
   <h3>Overview</h3>
   <p>
     A smart mirror built into a stained wood frame, using two-way mirror glass mounted over a repurposed
-    monitor. A Raspberry Pi drives the display behind the glass, showing live modules like time and
-    weather. A physical toggle switch mounted on the frame controls power to the unit.
+    monitor. A Raspberry Pi drives the display behind the glass, showing the date, time, weather
+    and a five-day forecast. A physical toggle switch mounted on the frame controls power to the unit.
   </p>
+  <p>
+    The monitor is a 27-inch panel turned on its side. The Pi runs the MagicMirror server and opens it
+    full screen in Chromium when it starts. Every Monday around 4 AM it installs the latest release and
+    checks that the clock still shows up. If it doesn't, the Pi goes back to the version it had.
+  </p>
+
+  <h3>Bringing it up to date</h3>
+  <p>By 2026 the software was four years old. These are the problems the update ran into.</p>
+  <ul class="list">
+    <li><strong>No packages for this Pi:</strong> it runs a 32-bit system, which the usual Node installer and MagicMirror's own app no longer support. It now uses Node's official build and shows the page in Chromium instead.</li>
+    <li><strong>Weather refused to load:</strong> the new version defaults to a weather service that needs a separate subscription. It had to be pointed back at the original one.</li>
+    <li><strong>A broken forecast:</strong> it showed one value per line, because the Pi's version of Chromium is too old for the new layout. Custom CSS lays it out as a table.</li>
+  </ul>
 
   <h3>Gallery</h3>
   <div class="gallery">
+    <figure class="gallery-item">
+      <div class="media media--top"><img loading="lazy" src="assets/projects/magic-mirror/mirror-screen.webp" alt="The mirror's screen: date and clock at the top, current weather and a five-day forecast at the bottom"></div>
+      <figcaption class="cap">What the monitor shows, December 2026</figcaption>
+    </figure>
     <figure class="gallery-item">
       <div class="media"><img loading="lazy" src="assets/projects/magic-mirror/mirror-display.jpg" alt="Magic mirror live display showing time and weather forecast"></div>
       <figcaption class="cap">Live display: time, weather forecast</figcaption>
@@ -496,6 +578,81 @@ MOSFET ON  (transmit high, gate high) -> MOSFET pulls bus LOW   (active transmis
     <figure class="gallery-item">
       <div class="media"><img loading="lazy" src="assets/projects/magic-mirror/mirror-switch.jpg" alt="Stained wood frame corner with mounted power toggle switch and mirror glass"></div>
       <figcaption class="cap">Frame detail with power switch</figcaption>
+    </figure>
+  </div>
+</template>
+
+<template id="tpl-camera-server">
+  <h2 id="detail-title">Home camera server</h2>
+  <p class="stack">Ubuntu, Docker, Frigate, Tailscale</p>
+
+  <h3>Overview</h3>
+  <p>
+    Three Wi-Fi cameras record to an old Acer laptop running Ubuntu Server. Frigate, an open source
+    camera recorder, runs on it in Docker, detects people on the laptop's CPU, and keeps recordings for
+    7 days. I reach it from my phone over Tailscale, a private network, so no port is open to the internet.
+  </p>
+
+  <h3>How it works</h3>
+  <ul class="list">
+    <li><strong>One connection per camera:</strong> a relay called go2rtc holds the video stream from each camera and shares it with detection, recording and the live view.</li>
+    <li><strong>Clips, not constant video:</strong> it saves footage only when it detects something inside the zones I drew. That kept the 931 GB drive about 5 percent full.</li>
+    <li><strong>No graphics card:</strong> the laptop has a two-core i3 and 4 GB of memory. Memory is the limit, not the processor, so the extra features that used the most of it are off.</li>
+    <li><strong>Built-in backup power:</strong> the laptop's battery keeps it on through a short power cut.</li>
+  </ul>
+  <p>Measured on December 7, 2026, with all three cameras on:</p>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Measurement</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Each camera</td><td>5 frames a second</td></tr>
+        <tr><td>One detection</td><td>71 ms</td></tr>
+        <tr><td>Processor use</td><td>34%</td></tr>
+        <tr><td>Memory free</td><td>1.3 GB of 4 GB</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>The three-day outage</h3>
+  <p>
+    In December 2026 the server went offline for almost three days while the laptop looked normal. The
+    logs showed that the router had dropped the connection, and the Wi-Fi driver then refused the new
+    security key every time it tried to reconnect. Ubuntu took that for a wrong password and stopped
+    trying. The password was fine and the signal was strong. The driver was stuck, and a reboot cleared it.
+  </p>
+  <p>
+    A watchdog script now lets it recover without me. Every minute it checks that the router answers. If
+    it doesn't, the watchdog starts with the smallest fix and logs each step. It reboots at most once every 6 hours.
+  </p>
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead><tr><th>Time offline</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td>3 minutes</td><td>Restarts the Wi-Fi service</td></tr>
+        <tr><td>6 minutes</td><td>Reloads the Wi-Fi driver</td></tr>
+        <tr><td>15 minutes</td><td>Reboots the laptop</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Other problems along the way</h3>
+  <ul class="list">
+    <li><strong>No events at all:</strong> I checked the zones, notifications and recording settings first. The real cause was that this version of Frigate leaves detection off by default, and I had never turned it on.</li>
+    <li><strong>Running out of memory:</strong> the laptop has 4 GB. Face recognition grew to about 1.5 GB until Linux killed it, and detection stopped with it. Image search later pushed the same process over the limit. With both off, it dropped from about 1 GB to 284 MB.</li>
+    <li><strong>An outage that wasn't one:</strong> the server seemed to be down, but the router had only given it a new address. The laptop now sets its own fixed address.</li>
+    <li><strong>Cameras refusing the login:</strong> after too many wrong attempts during setup, the cameras locked their video login, and nothing in their app said so. Turning them off and on cleared it.</li>
+    <li><strong>Sleeping with the lid closed:</strong> my settings change had never saved, and the command I used to check it doesn't show that setting. I fixed the file and checked the live setting instead.</li>
+  </ul>
+
+  <h3>Gallery</h3>
+  <div class="gallery gallery--screens">
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/camera-server/review.webp" alt="Frigate's review page: a grid of clips where it found a person, with every picture blurred"></div>
+      <figcaption class="cap">Clips where it found a person, blurred and with the times hidden</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media"><img loading="lazy" src="assets/projects/camera-server/metrics.webp" alt="Frigate's system page with graphs of detection speed, processor use and memory use"></div>
+      <figcaption class="cap">Detection speed and load, December 27, 2026</figcaption>
     </figure>
   </div>
 </template>

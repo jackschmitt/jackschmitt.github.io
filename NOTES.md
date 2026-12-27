@@ -9,19 +9,27 @@ Jack's input or a photo.
 
 ## Christmas light show
 
-- The write-up could say what software sequences the show, how the audio stays in sync, and how
-  the schedule is triggered.
+- The write-up could say how the schedule is triggered.
 
 ## Magic mirror
 
-- The write-up could say how the frame was built and which modules it shows (calendar, news, etc.).
+- The write-up could say how the frame was built.
 
 ## Home camera server
 
-- It is text only on the page. A Frigate dashboard screenshot would get it a frame, as long as it
-  shows no camera locations, hostnames or addresses.
+- The pictures are blurred on purpose. Never show camera names, addresses or event times. The unedited
+  screenshots stay in the NVR project folder.
+
+## Clemson Car Smash
+
+- The photo is from November 2026. A 2024 or 2025 photo would match the years Jack led it.
+
+## Theta Tau portal
+
+- The portal pictures are the real pages with made-up names and numbers. Never use real members' data here.
 
 ## Unused images
 
+- `assets/projects/theta-tau/brother-view-voting.png` and `admin-view-voting.png` are the August voting pages, replaced in December 2026.
 - `assets/projects/theta-tau/homepage.jpg` is the old site and is no longer used.
 - `assets/frames/jack.webp` and `assets/headshot.png` are the blue polo photo, replaced by the suit photo.

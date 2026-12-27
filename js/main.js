@@ -27,7 +27,7 @@
   });
 
   // Emptying the dialog also stops any video.
-  detail.addEventListener('close', () => detailBody.replaceChildren());
+  detail.addEventListener('close', () => { if (!detail.open) detailBody.replaceChildren(); });
   viewer.addEventListener('close', () => stage.replaceChildren());
 
   // Every photo and video in a project opens full size, with previous and next.
