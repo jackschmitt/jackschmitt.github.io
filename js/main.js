@@ -89,3 +89,30 @@
     startX = null;
   });
 })();
+
+// GitHub chart. The numbers come from .github/update-contributions.sh, which runs every Monday.
+(async () => {
+  const calendar = document.getElementById('calendar');
+  const data = await fetch('assets/data/contributions.json').then(r => r.json());
+  const day = new Date(`${data.start}T12:00:00Z`);
+  let week, month;
+  data.counts.forEach((count, i) => {
+    const weekday = day.getUTCDay();
+    if (!week || weekday === 0) {
+      week = calendar.appendChild(document.createElement('div'));
+      week.className = 'week';
+      const name = day.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' });
+      if (name !== month && day.getUTCDate() <= 7) week.appendChild(document.createElement('b')).textContent = name;
+      month = name;
+    }
+    const cell = week.appendChild(document.createElement('i'));
+    cell.dataset.level = data.levels[i];
+    cell.style.gridRow = weekday + 1;
+    cell.title = `${count} on ${day.toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' })}`;
+    day.setUTCDate(day.getUTCDate() + 1);
+  });
+  const total = `${data.total.toLocaleString('en-US')} contributions in the last year`;
+  calendar.setAttribute('role', 'img');
+  calendar.setAttribute('aria-label', total);
+  document.getElementById('calendar-total').textContent = total;
+})();

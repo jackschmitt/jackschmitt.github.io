@@ -31,3 +31,8 @@ Jack's input or a photo.
 ## Unused images
 
 - `assets/frames/jack.webp` and `assets/headshot.png` are the blue polo photo, replaced by the suit photo.
+
+## GitHub chart
+
+- The numbers are in `assets/data/contributions.json`. `.github/update-contributions.sh` refreshes them, and `.github/workflows/contributions.yml` runs it every Monday.
+- The chart counts what GitHub shows publicly, private repositories included.

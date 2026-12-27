@@ -106,13 +106,47 @@ h2 + .row { margin-top: 64px; }
 .list-two article { break-inside: avoid; padding-bottom: 42px; }
 .list-two p { margin-top: 8px; }
 
+/* ---------- GitHub chart ---------- */
+.github { padding: 50px 0 120px; }
+.github .frame { margin-top: 52px; }
+.calendar { display: flex; gap: 3px; padding-top: 28px; min-height: 120px; }
+.week { position: relative; flex: 1; display: grid; gap: 3px; align-content: start; }
+.week b { position: absolute; left: 0; top: -28px; font-size: 16px; font-weight: 400; color: var(--muted); }
+.week i { aspect-ratio: 1; border-radius: 2px; background: #efe9e9; }
+.week i[data-level="1"] { background: #dfb9c0; }
+.week i[data-level="2"] { background: #bf7482; }
+.week i[data-level="3"] { background: #8f3043; }
+.week i[data-level="4"] { background: var(--garnet); }
+.phone-only { display: none; }
+
 /* ---------- Experience, skills, contact ---------- */
-.experience .wrap, .skills .wrap { display: grid; grid-template-columns: 4fr 8fr; gap: 48px; padding: 110px 0; border-top: 1px solid var(--line); }
-.job { padding-bottom: 40px; }
-.job:last-child { padding-bottom: 0; }
-.job p { color: var(--muted); }
-.job ul { margin-top: 10px; max-width: 66ch; }
-.job li + li { margin-top: 6px; }
+.experience { padding: 120px 0; background: var(--wall); }
+.timeline { position: relative; margin-top: 64px; }
+.timeline::before, .timeline::after { content: ''; position: absolute; left: calc(33.33% - 1px); top: 12px; bottom: 0; width: 2px; background: #cfc4c5; }
+.timeline::after { background: var(--garnet); transform-origin: top; transform: scaleY(0); }
+.year { display: grid; grid-template-columns: 1fr 2fr; }
+.year-label { position: sticky; top: 40px; align-self: start; font-size: clamp(60px, 8vw, 116px); line-height: .8; letter-spacing: -.04em; font-weight: 400; }
+.year-items { padding-left: 48px; }
+.job { position: relative; padding-bottom: 60px; }
+.job::before { content: ''; position: absolute; z-index: 1; left: -55px; top: 9px; width: 14px; height: 14px; border-radius: 50%; background: var(--garnet); }
+.year:last-child .job:last-child { padding-bottom: 0; }
+.job h4 { margin: 0; font-size: 27px; line-height: 1.15; letter-spacing: -.015em; font-weight: 500; }
+.job p { margin-top: 8px; max-width: 56ch; }
+.job .where { display: flex; flex-wrap: wrap; gap: 0 20px; max-width: none; color: var(--muted); }
+
+/* Lines up with the jobs above */
+.more-detail { margin: 60px 0 0 calc(33.33% + 48px); }
+
+/* The line fills in as you scroll, in browsers that support it. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .timeline::after { animation: fill linear both; animation-timeline: --line; }
+    .timeline { view-timeline: --line block; view-timeline-inset: 60% 40%; }
+  }
+}
+@keyframes fill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+
+.skills .wrap { display: grid; grid-template-columns: 4fr 8fr; gap: 48px; padding: 110px 0; }
 .skills dt { font-size: 22px; font-weight: 500; color: var(--garnet); }
 .skills dd { margin-bottom: 20px; }
 
@@ -136,11 +170,9 @@ dialog::backdrop { background: rgba(28, 14, 17, .7); }
 .detail-body a { font-weight: 600; color: var(--garnet); }
 .list { padding-left: 1.2em; list-style: disc; }
 .list li + li { margin-top: 8px; }
-.code-block { margin: 16px 0 0; padding: 18px 20px; overflow-x: auto; border-radius: 3px; background: var(--wall); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-.table-scroll { margin-top: 16px; overflow-x: auto; }
-.data-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-.data-table th, .data-table td { padding: 10px 16px 10px 0; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
-.data-table th { font-weight: 600; color: var(--garnet); }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 20px 0 0; padding: 0; list-style: none; }
+.steps li { padding-top: 12px; border-top: 3px solid var(--garnet); }
+.steps strong { display: block; font-weight: 600; color: var(--garnet); }
 
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px 18px; margin-top: 16px; }
 .gallery-item { cursor: pointer; }
@@ -196,16 +228,30 @@ dialog::backdrop { background: rgba(28, 14, 17, .7); }
 
   .more { padding: 76px 0 34px; }
   .list-two { columns: 1; margin-top: 32px; }
-  .experience .wrap, .skills .wrap { grid-template-columns: 1fr; gap: 32px; padding: 72px 0; }
+  .github { padding: 20px 0 76px; }
+  .github .frame { margin-top: 32px; }
+  .experience { padding: 76px 0; }
+  .timeline { margin-top: 40px; }
+  .timeline::before, .timeline::after { left: 6px; }
+  .year { display: block; }
+  .year-label { position: static; padding: 0 0 22px 32px; font-size: 56px; }
+  .year-items { padding-left: 32px; }
+  .more-detail { margin: 40px 0 0 32px; }
+  .job { padding-bottom: 40px; }
+  .job::before { left: -32px; }
+  .skills .wrap { grid-template-columns: 1fr; gap: 32px; padding: 72px 0; }
 }
 
 @media (max-width: 680px) {
+  .calendar { min-height: 90px; }
+  .week:nth-last-child(n + 27) { display: none; }
+  .phone-only { display: inline; }
+  .steps { grid-template-columns: 1fr; gap: 14px; }
   .relay .mat, .lights .mat { padding: 10px; }
   .relay .edge, .lights .edge { padding: 6px; }
   .frame figcaption { margin-top: 12px; }
   .detail > .close { margin: 14px 14px 0 0; top: 14px; }
   .detail-body { padding: 24px 20px 32px; }
-  .data-table { font-size: 17px; }
   .bar { flex-wrap: wrap; }
   .bar p { order: -1; flex-basis: 100%; }
 }
