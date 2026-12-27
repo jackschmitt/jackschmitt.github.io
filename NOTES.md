@@ -5,9 +5,7 @@ Jack's input or a photo.
 
 ## Résumé
 
-- Update the résumé: add Cox LEAD, take off the phone number. Then save the PDF as
-  `assets/resume/Jack_Schmitt_Resume.pdf` and add a Résumé link where the comment is in the hero
-  of `index.html`. There is no résumé link on the page until then.
+- The hero links to `assets/resume/Jack_Schmitt_Resume.pdf`. To update it, replace that file and keep the name.
 
 ## Christmas light show
 
