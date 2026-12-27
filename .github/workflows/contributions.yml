@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 jobs:
   update:
@@ -17,12 +16,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: .github/update-contributions.sh
-      - name: Save and publish if the numbers changed
+      - name: Save if the numbers changed
         run: |
           git diff --quiet -- assets/data/contributions.json && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update GitHub chart' -- assets/data/contributions.json
           git push
-          # A push made by a workflow does not rebuild the site by itself.
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

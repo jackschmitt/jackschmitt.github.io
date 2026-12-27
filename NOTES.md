@@ -36,3 +36,8 @@ Jack's input or a photo.
 
 - The numbers are in `assets/data/contributions.json`. `.github/update-contributions.sh` refreshes them, and `.github/workflows/contributions.yml` runs it every Monday.
 - The chart counts what GitHub shows publicly, private repositories included.
+
+## Domain
+
+- The site is at schmitty.dev, bought at Cloudflare on December 27, 2026. DNS is there too, with the records set to "DNS only" so GitHub can renew the HTTPS certificate.
+- `CNAME` tells GitHub Pages the domain. Don't delete it.
