@@ -26,4 +26,3 @@ Jack's input or a photo.
 ## Unused images
 
 - `assets/projects/theta-tau/homepage.jpg` is the old site and is no longer used.
-- `assets/projects/pcb-sensor/`: the temperature sensor board was taken off the site.
