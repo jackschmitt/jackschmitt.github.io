@@ -26,3 +26,4 @@ Jack's input or a photo.
 ## Unused images
 
 - `assets/projects/theta-tau/homepage.jpg` is the old site and is no longer used.
+- `assets/frames/jack.webp` and `assets/headshot.png` are the blue polo photo, replaced by the suit photo.
