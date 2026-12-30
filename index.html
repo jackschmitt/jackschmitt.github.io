@@ -182,7 +182,7 @@
     <div class="wrap">
       <h2>More projects</h2>
       <div class="small">
-        <article class="mirror">
+        <article class="with-frame mirror">
           <figure class="frame" data-project="magic-mirror">
             <div class="edge"><div class="mat"><img src="assets/frames/mirror.webp" width="1100" height="1467" loading="lazy" alt="The finished magic mirror"></div></div>
           </figure>
@@ -196,18 +196,24 @@
             </p>
           </div>
         </article>
-        <div class="others">
-          <article>
-            <h3>Hubitat smart home hub</h3>
-            <p>About 20 lights and plugs with custom rules that keep working without internet.</p>
-            <p class="stack">Hubitat Elevation, Groovy, Zigbee</p>
-          </article>
-          <article>
+        <article class="with-frame">
+          <figure class="frame is-video" data-project="tv-lighting">
+            <div class="edge"><div class="mat"><div class="media"><img src="assets/projects/tv-lighting/red-and-blue.webp" width="1280" height="960" loading="lazy" alt="A TV in a dark room, with the wall behind it lit pink, blue and white to match the screen"></div></div></div>
+          </figure>
+          <div>
             <h3>Ambient TV lighting</h3>
             <p>An LED strip behind the TV that matches the colors on screen.</p>
             <p class="stack">Raspberry Pi, HyperHDR</p>
-          </article>
-        </div>
+            <p class="links">
+              <button type="button" data-project="tv-lighting" aria-haspopup="dialog" aria-label="See the project and video: Ambient TV lighting">See the video</button>
+            </p>
+          </div>
+        </article>
+        <article>
+          <h3>Hubitat smart home hub</h3>
+          <p>About 20 lights and plugs with custom rules that keep working without internet.</p>
+          <p class="stack">Hubitat Elevation, Groovy, Zigbee</p>
+        </article>
       </div>
     </div>
   </section>
@@ -524,6 +530,37 @@
     <figure class="gallery-item">
       <div class="media"><img loading="lazy" src="assets/projects/magic-mirror/mirror-switch.jpg" alt="Stained wood frame corner with mounted power toggle switch and mirror glass"></div>
       <figcaption class="cap">Frame detail with power switch</figcaption>
+    </figure>
+  </div>
+</template>
+
+<template id="tpl-tv-lighting">
+  <h2 id="detail-title">Ambient TV lighting</h2>
+  <p class="stack">Raspberry Pi, HyperHDR</p>
+  <p>
+    A Raspberry Pi running HyperHDR, an open source program, reads the colors along the edges of the
+    picture. It sets the LED strip behind the TV to match, so the wall changes with the screen.
+  </p>
+
+  <h3>Gallery</h3>
+  <div class="gallery">
+    <figure class="gallery-item gallery-video">
+      <div class="media">
+        <img loading="lazy" src="assets/projects/tv-lighting/red-and-blue.webp" alt="Still from the TV lighting video" data-video="assets/projects/tv-lighting/tv-lighting.mp4" data-title="Ambient TV lighting video">
+      </div>
+      <figcaption class="cap">The lights following a movie, no sound</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media">
+        <img loading="lazy" src="assets/projects/tv-lighting/red.webp" alt="The wall lit pink and red during a red scene">
+      </div>
+      <figcaption class="cap">A red scene</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <div class="media">
+        <img loading="lazy" src="assets/projects/tv-lighting/orange.webp" alt="The wall lit warm pink during an orange scene">
+      </div>
+      <figcaption class="cap">An orange scene</figcaption>
     </figure>
   </div>
 </template>

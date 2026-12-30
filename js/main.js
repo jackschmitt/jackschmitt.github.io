@@ -62,10 +62,12 @@
   function show(i) {
     index = (i + media.length) % media.length;
     const item = media[index];
-    const el = document.createElement(item.video ? 'iframe' : 'img');
+    const file = item.src.endsWith('.mp4');
+    const el = document.createElement(file ? 'video' : item.video ? 'iframe' : 'img');
+    if (file) { el.ariaLabel = item.alt; el.controls = el.autoplay = el.muted = el.loop = el.playsInline = true; }
     el.src = item.src;
-    if (item.video) { el.title = item.alt; el.allowFullscreen = true; el.referrerPolicy = 'strict-origin-when-cross-origin'; }
-    else el.alt = item.alt;
+    if (item.video && !file) { el.title = item.alt; el.allowFullscreen = true; el.referrerPolicy = 'strict-origin-when-cross-origin'; }
+    else if (!file) el.alt = item.alt;
     stage.replaceChildren(el);
     const many = media.length > 1;
     caption.textContent = many ? `${item.caption} (${index + 1} of ${media.length})` : item.caption;
