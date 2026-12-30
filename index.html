@@ -91,6 +91,20 @@
             </p>
           </div>
         </div>
+        <div class="row cameras">
+          <figure class="frame" data-project="camera-server">
+            <div class="edge"><div class="mat"><img src="assets/projects/camera-server/review.webp" width="1600" height="828" loading="lazy" alt="A grid of camera clips where the server found a person, with every picture blurred"></div></div>
+            <figcaption>Clips where it found a person, blurred and with the times hidden</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Home camera server</h3>
+            <p>An old laptop that records three cameras, detects people and repairs its own Wi-Fi connection.</p>
+            <p class="stack">Ubuntu, Docker, Frigate, Tailscale</p>
+            <p class="links">
+              <button type="button" data-project="camera-server" aria-haspopup="dialog" aria-label="See the full project: Home camera server">See the full project</button>
+            </p>
+          </div>
+        </div>
         <div class="row lights">
           <figure class="frame a" data-project="christmas-lights">
             <div class="edge"><div class="mat"><img src="assets/frames/control-box.webp" width="1100" height="1467" loading="lazy" alt="Relays and wiring in the control box"></div></div>
@@ -120,34 +134,6 @@
             <p class="stack">three.js, Rapier, Vite, Node</p>
             <p class="links">
               <button type="button" data-project="carolina-campus" aria-haspopup="dialog" aria-label="See the full project: Carolina Campus">See the full project</button>
-            </p>
-          </div>
-        </div>
-        <div class="row mirror">
-          <figure class="frame" data-project="magic-mirror">
-            <div class="edge"><div class="mat"><img src="assets/frames/mirror.webp" width="1100" height="1467" loading="lazy" alt="The finished magic mirror"></div></div>
-          </figure>
-          <div class="text">
-            <h3>Magic mirror</h3>
-            <p>Two-way glass over a monitor that shows the time and weather. It still runs at home.</p>
-            <p class="stack">Raspberry Pi 3B+, MagicMirror²</p>
-            <p class="links">
-              <button type="button" data-project="magic-mirror" aria-haspopup="dialog" aria-label="See the full project: Magic mirror">See the full project</button>
-              <a href="https://github.com/jackschmitt/MagicMirror" target="_blank" rel="noopener">Code on GitHub</a>
-            </p>
-          </div>
-        </div>
-        <div class="row cameras">
-          <figure class="frame" data-project="camera-server">
-            <div class="edge"><div class="mat"><img src="assets/projects/camera-server/review.webp" width="1600" height="828" loading="lazy" alt="A grid of camera clips where the server found a person, with every picture blurred"></div></div>
-            <figcaption>Clips where it found a person, blurred and with the times hidden</figcaption>
-          </figure>
-          <div class="text">
-            <h3>Home camera server</h3>
-            <p>An old laptop that records three cameras, detects people and repairs its own Wi-Fi connection.</p>
-            <p class="stack">Ubuntu, Docker, Frigate, Tailscale</p>
-            <p class="links">
-              <button type="button" data-project="camera-server" aria-haspopup="dialog" aria-label="See the full project: Home camera server">See the full project</button>
             </p>
           </div>
         </div>
@@ -195,23 +181,33 @@
   <section class="more">
     <div class="wrap">
       <h2>More projects</h2>
-      <div class="list-two">
-        <article>
-          <h3>Self-driving Duckiebot</h3>
-          <p>PID control that keeps a small robot in its lane.</p>
-          <p class="stack">ROS, Docker, Python</p>
-          <p class="links"><button type="button" data-project="duckiebot" aria-haspopup="dialog" aria-label="See the project and video: Self-driving Duckiebot">See the project and video</button></p>
+      <div class="small">
+        <article class="mirror">
+          <figure class="frame" data-project="magic-mirror">
+            <div class="edge"><div class="mat"><img src="assets/frames/mirror.webp" width="1100" height="1467" loading="lazy" alt="The finished magic mirror"></div></div>
+          </figure>
+          <div>
+            <h3>Magic mirror</h3>
+            <p>Two-way glass over a monitor that shows the time and weather. It still runs at home.</p>
+            <p class="stack">Raspberry Pi 3B+, MagicMirror²</p>
+            <p class="links">
+              <button type="button" data-project="magic-mirror" aria-haspopup="dialog" aria-label="See more pictures: Magic mirror">See more pictures</button>
+              <a href="https://github.com/jackschmitt/MagicMirror" target="_blank" rel="noopener">Code on GitHub</a>
+            </p>
+          </div>
         </article>
-        <article>
-          <h3>Hubitat smart home hub</h3>
-          <p>About 20 lights and plugs with custom rules that keep working without internet.</p>
-          <p class="stack">Hubitat Elevation, Groovy, Zigbee</p>
-        </article>
-        <article>
-          <h3>Ambient TV lighting</h3>
-          <p>An LED strip behind the TV that matches the colors on screen.</p>
-          <p class="stack">Raspberry Pi, HyperHDR</p>
-        </article>
+        <div class="others">
+          <article>
+            <h3>Hubitat smart home hub</h3>
+            <p>About 20 lights and plugs with custom rules that keep working without internet.</p>
+            <p class="stack">Hubitat Elevation, Groovy, Zigbee</p>
+          </article>
+          <article>
+            <h3>Ambient TV lighting</h3>
+            <p>An LED strip behind the TV that matches the colors on screen.</p>
+            <p class="stack">Raspberry Pi, HyperHDR</p>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -537,8 +533,8 @@
   <p class="stack">Ubuntu, Docker, Frigate, Tailscale</p>
   <p>
     Three Wi-Fi cameras record to an old Acer laptop. Frigate, an open source recorder, detects people on
-    the laptop's processor and saves clips instead of constant video. I watch from my phone over a
-    private network, so nothing is open to the internet.
+    the laptop's processor and saves clips instead of constant video. I watch from my phone,
+    behind a login that only accepts emails I have approved.
   </p>
 
   <h3>The three-day outage</h3>
@@ -571,25 +567,6 @@
     </figure>
   </div>
 </template>
-
-<template id="tpl-duckiebot">
-  <h2 id="detail-title">Self-driving Duckiebot</h2>
-  <p class="stack">ROS, Docker, Python</p>
-
-  <h3>Overview</h3>
-  <p>Implemented PID control for autonomous robot navigation on a Duckiebot platform running ROS in Docker.</p>
-
-  <h3>Gallery</h3>
-  <div class="gallery">
-    <figure class="gallery-item gallery-video">
-      <div class="media">
-        <img loading="lazy" src="assets/projects/duckiebot/lane-view.webp" alt="The robot camera view of its lane" data-video="https://www.youtube.com/embed/XKx29BpsUXA" data-title="Self-driving Duckiebot video">
-      </div>
-      <figcaption class="cap">Autonomous navigation demo</figcaption>
-    </figure>
-  </div>
-</template>
-
 <script src="js/main.js"></script>
 </body>
 </html>
